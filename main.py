@@ -1,366 +1,427 @@
-
-import os
-import json
-import time
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""FoxDetector -> sing-box real tests -> Shadowrocket and Clash subscriptions."""
 import base64
+import copy
 import hashlib
+import json
+import os
+import shutil
+import socket
 import subprocess
 import tempfile
+import time
+import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from datetime import datetime, timezone
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+OUT = ROOT / "output"
+STATE_FILE = DATA / "batch-state.json"
+REPORT_FILE = OUT / "test-report.json"
+SR_FILE = OUT / "shadowrocket.txt"
+CLASH_FILE = OUT / "clash.yaml"
 
 SOURCE_URL = "https://sub.foxdetector.com/en/top500/sing-box.json"
-SING_BOX = os.getenv("SING_BOX", "sing-box")
-HISTORY_FILE = Path("data/node-history.json")
-REPORT_FILE = Path("output/test-report.json")
-SHADOWROCKET_FILE = Path("output/shadowrocket.txt")
-CLASH_FILE = Path("output/clash.yaml")
-
-TEST_URL = "https://www.cloudflare.com/cdn-cgi/trace"
+SUPPORTED = {"shadowsocks", "vmess", "vless", "trojan", "hysteria2", "tuic"}
+BATCH_SIZE = 200
+WORKERS = 20
 TEST_TIMEOUT = 15
-STABLE_SUCCESS_ROUNDS = 3
-FAILED_ROUNDS_TO_REMOVE = 3
-PORT = 20808
+TEST_URL = "https://www.cloudflare.com/cdn-cgi/trace"
+USER_AGENT = "Mozilla/5.0 node-pool-check/1.0"
 
-SUPPORTED = {
-    "shadowsocks", "vmess", "vless", "trojan",
-    "hysteria2", "tuic"
-}
-GROUP_TYPES = {"selector", "urltest", "url-test", "direct", "block", "dns"}
-
-def now():
-    return datetime.now(timezone.utc).isoformat()
-
-def read_json(path, default):
+def load_json(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return default
+    except (OSError, json.JSONDecodeError):
+        return copy.deepcopy(default)
+
+def save_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(path)
 
 def fetch_source():
-    req = urllib.request.Request(
-        SOURCE_URL,
-        headers={"User-Agent": "C-Node-Pool/1.0"}
-    )
-    with urllib.request.urlopen(req, timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+    request = urllib.request.Request(SOURCE_URL, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=45) as response:
+        data = json.loads(response.read().decode("utf-8-sig"))
+    if not isinstance(data, dict) or not isinstance(data.get("outbounds"), list):
+        raise RuntimeError("FoxDetector 返回的不是有效 sing-box JSON")
+    return data
 
 def extract_nodes(config):
-    nodes = []
-    for item in config.get("outbounds", []):
+    nodes = {}
+    for item in config["outbounds"]:
         if not isinstance(item, dict):
             continue
-        if item.get("type") not in SUPPORTED:
+        kind = str(item.get("type", "")).lower()
+        if kind not in SUPPORTED or not item.get("tag"):
             continue
-        if not item.get("tag"):
-            continue
-        nodes.append(item)
+        node = copy.deepcopy(item)
+        key_data = {k: v for k, v in node.items() if k != "tag"}
+        key = hashlib.sha256(
+            json.dumps(key_data, sort_keys=True, ensure_ascii=False).encode("utf-8")
+        ).hexdigest()
+        nodes.setdefault(key, node)
     return nodes
 
-def node_id(node):
-    # 不把密码等敏感字段写入历史记录
-    stable = {
-        k: v for k, v in node.items()
-        if k not in {"tag", "password", "uuid", "private_key"}
-    }
-    stable["type"] = node.get("type")
-    stable["server"] = node.get("server")
-    stable["server_port"] = node.get("server_port")
-    stable["tag"] = node.get("tag")
-    raw = json.dumps(stable, sort_keys=True, ensure_ascii=False)
-    return hashlib.sha256(raw.encode()).hexdigest()
+def get_free_port():
+    with socket.socket() as sock:
+        sock.bind(("127.0.0.1", 0))
+        return sock.getsockname()[1]
 
-def deduplicate(nodes):
-    result = {}
-    for node in nodes:
-        result.setdefault(node_id(node), node)
-    return result
-
-def make_test_config(all_outbounds, selected_tag):
-    # 保留原始出站配置，以便节点引用其他出站时仍能解析
-    return {
+def test_node(node):
+    port = get_free_port()
+    test_outbound = copy.deepcopy(node)
+    test_outbound["tag"] = "tested-node"
+    config = {
         "log": {"level": "error"},
         "inbounds": [{
-            "type": "mixed",
-            "tag": "test-in",
-            "listen": "127.0.0.1",
-            "listen_port": PORT
+            "type": "mixed", "tag": "local-in",
+            "listen": "127.0.0.1", "listen_port": port
         }],
-        "outbounds": all_outbounds,
-        "route": {"final": selected_tag}
+        "outbounds": [
+            test_outbound,
+            {"type": "direct", "tag": "direct"}
+        ],
+        "route": {"final": "tested-node"}
     }
-
-def test_node(all_outbounds, node):
-    cfg = make_test_config(all_outbounds, node["tag"])
-    with tempfile.TemporaryDirectory() as temp:
-        config_path = Path(temp) / "config.json"
-        config_path.write_text(
-            json.dumps(cfg, ensure_ascii=False),
-            encoding="utf-8"
-        )
-
-        process = subprocess.Popen(
-            [SING_BOX, "run", "-c", str(config_path)],
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL
-        )
+    with tempfile.TemporaryDirectory(prefix="node-check-") as folder:
+        config_path = Path(folder) / "config.json"
+        config_path.write_text(json.dumps(config, ensure_ascii=False), encoding="utf-8")
+        process = None
+        started = time.monotonic()
         try:
-            time.sleep(1.5)
+            process = subprocess.Popen(
+                ["sing-box", "run", "-c", str(config_path)],
+                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+            )
+            time.sleep(1)
             if process.poll() is not None:
-                return False, None, "sing-box启动失败"
-
-            start = time.monotonic()
+                return {"ok": False, "latency_ms": None, "error": "sing-box 启动失败"}
             result = subprocess.run(
                 [
-                    "curl", "-sS", "-L",
-                    "--proxy", f"http://127.0.0.1:{PORT}",
-                    "--connect-timeout", "8",
-                    "--max-time", str(TEST_TIMEOUT),
-                    TEST_URL
+                    "curl", "-sS", "-L", "--max-time", str(TEST_TIMEOUT),
+                    "--proxy", f"socks5h://127.0.0.1:{port}",
+                    "-A", USER_AGENT, TEST_URL,
+                    "-o", os.devnull, "-w", "%{http_code}"
                 ],
-                capture_output=True,
-                text=True,
-                timeout=TEST_TIMEOUT + 3
+                capture_output=True, text=True
             )
-            latency = round((time.monotonic() - start) * 1000)
-
-            if result.returncode == 0 and "ip=" in result.stdout:
-                return True, latency, None
-
-            error = (result.stderr or "HTTPS访问失败")[:300]
-            return False, latency, error
-
+            status = (result.stdout or "").strip()
+            ok = result.returncode == 0 and status.startswith("2")
+            return {
+                "ok": ok,
+                "latency_ms": round((time.monotonic() - started) * 1000) if ok else None,
+                "http_status": status,
+                "error": None if ok else (result.stderr or f"HTTP {status}")[:250]
+            }
         except Exception as exc:
-            return False, None, str(exc)[:300]
+            return {"ok": False, "latency_ms": None, "error": str(exc)[:250]}
         finally:
-            process.terminate()
-            try:
-                process.wait(timeout=3)
-            except subprocess.TimeoutExpired:
-                process.kill()
+            if process is not None:
+                process.terminate()
+                try:
+                    process.wait(timeout=3)
+                except subprocess.TimeoutExpired:
+                    process.kill()
 
-def b64(text):
-    return base64.b64encode(text.encode()).decode()
+def parts(node):
+    return str(node.get("server", "")), int(node.get("server_port", 0) or 0)
 
-def quote(value):
-    from urllib.parse import quote as urlquote
-    return urlquote(str(value), safe="")
+def tls_info(node):
+    value = node.get("tls") or {}
+    return value if isinstance(value, dict) else {}
 
-def to_shadowrocket(node):
-    typ = node.get("type")
-    server = node.get("server")
-    port = node.get("server_port")
-    tag = quote(node.get("tag", "node"))
-
-    if not server or not port:
+def shadowrocket_link(node):
+    kind = node.get("type")
+    host, port = parts(node)
+    if not host or not port:
         return None
+    tag = urllib.parse.quote(str(node.get("tag", "node")), safe="")
+    tls = tls_info(node)
+    sni = tls.get("server_name", "")
 
-    if typ == "trojan":
-        return (
-            f"trojan://{quote(node.get('password',''))}@{server}:{port}"
-            f"?sni={quote(node.get('tls',{}).get('server_name',''))}#{tag}"
-        )
+    if kind == "shadowsocks":
+        method, password = node.get("method"), node.get("password")
+        if not method or password is None:
+            return None
+        raw = f"{method}:{password}@{host}:{port}".encode()
+        token = base64.urlsafe_b64encode(raw).decode().rstrip("=")
+        return f"ss://{token}#{tag}"
 
-    if typ == "vless":
-        tls = node.get("tls", {})
-        query = f"encryption=none&security={'tls' if tls.get('enabled') else 'none'}"
-        if tls.get("server_name"):
-            query += f"&sni={quote(tls['server_name'])}"
-        return (
-            f"vless://{node.get('uuid','')}@{server}:{port}"
-            f"?{query}#{tag}"
-        )
-
-    if typ == "shadowsocks":
-        method = node.get("method", "")
-        password = node.get("password", "")
-        userinfo = b64(f"{method}:{password}")
-        return f"ss://{userinfo}@{server}:{port}#{tag}"
-
-    if typ == "vmess":
-        obj = {
-            "v": "2",
-            "ps": node.get("tag", "node"),
-            "add": server,
-            "port": str(port),
-            "id": node.get("uuid", ""),
+    if kind == "vmess":
+        transport = node.get("transport") or {}
+        vmess = {
+            "v": "2", "ps": str(node.get("tag", "node")),
+            "add": host, "port": str(port), "id": node.get("uuid", ""),
             "aid": str(node.get("alter_id", 0)),
             "scy": node.get("security", "auto"),
-            "net": node.get("transport", {}).get("type", "tcp"),
-            "tls": "tls" if node.get("tls", {}).get("enabled") else "",
-            "sni": node.get("tls", {}).get("server_name", "")
+            "net": transport.get("type", "tcp"),
+            "tls": "tls" if tls.get("enabled") else "",
+            "sni": sni
         }
-        return "vmess://" + b64(json.dumps(obj, separators=(",", ":")))
+        token = base64.b64encode(json.dumps(vmess, separators=(",", ":")).encode()).decode()
+        return f"vmess://{token}"
 
-    if typ == "hysteria2":
-        return (
-            f"hysteria2://{quote(node.get('password',''))}@{server}:{port}"
-            f"?sni={quote(node.get('tls',{}).get('server_name',''))}#{tag}"
-        )
+    if kind == "vless":
+        uid = node.get("uuid")
+        if not uid:
+            return None
+        params = {}
+        if tls.get("enabled"):
+            params["security"] = "tls"
+            if sni:
+                params["sni"] = sni
+            reality = tls.get("reality") or {}
+            if reality.get("public_key"):
+                params["security"] = "reality"
+                params["pbk"] = reality["public_key"]
+            if reality.get("short_id"):
+                params["sid"] = reality["short_id"]
+        transport = node.get("transport") or {}
+        net = transport.get("type", "tcp")
+        if net != "tcp":
+            params["type"] = net
+            if transport.get("path"):
+                params["path"] = transport["path"]
+            headers = transport.get("headers") or {}
+            if headers.get("Host"):
+                params["host"] = headers["Host"]
+        if node.get("flow"):
+            params["flow"] = node["flow"]
+        query = urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
+        return f"vless://{urllib.parse.quote(str(uid), safe='')}@{host}:{port}?{query}#{tag}"
 
-    if typ == "tuic":
-        return (
-            f"tuic://{node.get('uuid','')}:{quote(node.get('password',''))}"
-            f"@{server}:{port}#{tag}"
-        )
+    if kind == "trojan":
+        password = node.get("password")
+        if password is None:
+            return None
+        params = {"sni": sni} if sni else {}
+        transport = node.get("transport") or {}
+        if transport.get("type") and transport["type"] != "tcp":
+            params["type"] = transport["type"]
+            if transport.get("path"):
+                params["path"] = transport["path"]
+        return f"trojan://{urllib.parse.quote(str(password), safe='')}@{host}:{port}?{urllib.parse.urlencode(params)}#{tag}"
+
+    if kind == "hysteria2":
+        password = node.get("password")
+        if password is None:
+            return None
+        params = {"sni": sni} if sni else {}
+        obfs = node.get("obfs") or {}
+        if isinstance(obfs, dict) and obfs.get("type"):
+            params["obfs"] = obfs["type"]
+            if obfs.get("password"):
+                params["obfs-password"] = obfs["password"]
+        return f"hysteria2://{urllib.parse.quote(str(password), safe='')}@{host}:{port}?{urllib.parse.urlencode(params)}#{tag}"
+
+    if kind == "tuic":
+        uid, password = node.get("uuid"), node.get("password")
+        if not uid or password is None:
+            return None
+        params = {"congestion_control": node.get("congestion_control", "bbr")}
+        if sni:
+            params["sni"] = sni
+        return f"tuic://{urllib.parse.quote(str(uid), safe='')}:{urllib.parse.quote(str(password), safe='')}@{host}:{port}?{urllib.parse.urlencode(params)}#{tag}"
 
     return None
 
-def to_clash(node):
-    typ = node.get("type")
-    item = {
-        "name": node.get("tag", "node"),
-        "type": typ,
-        "server": node.get("server"),
-        "port": node.get("server_port")
-    }
+def clash_proxy(node):
+    kind = node.get("type")
+    host, port = parts(node)
+    if not host or not port:
+        return None
+    tls = tls_info(node)
+    proxy = {"name": str(node.get("tag", f"{kind}-{host}")), "server": host, "port": port}
 
-    if typ == "shadowsocks":
-        item.update({
-            "cipher": node.get("method"),
-            "password": node.get("password")
+    if kind == "shadowsocks":
+        proxy.update({"type": "ss", "cipher": node.get("method"), "password": node.get("password")})
+        if node.get("plugin"):
+            proxy["plugin"] = node["plugin"]
+            if node.get("plugin_opts"):
+                proxy["plugin-opts"] = node["plugin_opts"]
+    elif kind == "vmess":
+        transport = node.get("transport") or {}
+        proxy.update({
+            "type": "vmess", "uuid": node.get("uuid"),
+            "alterId": node.get("alter_id", 0),
+            "cipher": node.get("security", "auto"),
+            "network": transport.get("type", "tcp")
         })
-    elif typ in {"vmess", "vless"}:
-        item["uuid"] = node.get("uuid")
-        if typ == "vmess":
-            item["alterId"] = node.get("alter_id", 0)
-            item["cipher"] = node.get("security", "auto")
-    elif typ == "trojan":
-        item["password"] = node.get("password")
-    elif typ == "hysteria2":
-        item["password"] = node.get("password")
-    elif typ == "tuic":
-        item["uuid"] = node.get("uuid")
-        item["password"] = node.get("password")
-
-    tls = node.get("tls", {})
-    if tls.get("enabled"):
-        item["tls"] = True
+        if tls.get("enabled"):
+            proxy["tls"] = True
+            if tls.get("server_name"):
+                proxy["servername"] = tls["server_name"]
+    elif kind == "vless":
+        transport = node.get("transport") or {}
+        proxy.update({
+            "type": "vless", "uuid": node.get("uuid"),
+            "network": transport.get("type", "tcp")
+        })
+        if node.get("flow"):
+            proxy["flow"] = node["flow"]
+        if tls.get("enabled"):
+            proxy["tls"] = True
+            if tls.get("server_name"):
+                proxy["servername"] = tls["server_name"]
+            reality = tls.get("reality") or {}
+            if reality.get("public_key"):
+                proxy["reality-opts"] = {
+                    "public-key": reality["public_key"],
+                    "short-id": reality.get("short_id", "")
+                }
+    elif kind == "trojan":
+        proxy.update({
+            "type": "trojan", "password": node.get("password"),
+            "sni": tls.get("server_name", host), "tls": True
+        })
+    elif kind == "hysteria2":
+        proxy.update({
+            "type": "hysteria2", "password": node.get("password"),
+            "sni": tls.get("server_name", host)
+        })
+        obfs = node.get("obfs") or {}
+        if isinstance(obfs, dict) and obfs.get("type"):
+            proxy["obfs"] = obfs["type"]
+            if obfs.get("password"):
+                proxy["obfs-password"] = obfs["password"]
+    elif kind == "tuic":
+        proxy.update({
+            "type": "tuic", "uuid": node.get("uuid"),
+            "password": node.get("password"),
+            "congestion-controller": node.get("congestion_control", "bbr"),
+            "udp-relay-mode": node.get("udp_relay_mode", "native")
+        })
         if tls.get("server_name"):
-            item["servername"] = tls["server_name"]
-        if tls.get("insecure"):
-            item["skip-cert-verify"] = True
+            proxy["sni"] = tls["server_name"]
+    else:
+        return None
 
-    return item
+    return {key: value for key, value in proxy.items() if value is not None}
 
-def main():
-    for path in [HISTORY_FILE, REPORT_FILE,
-                 SHADOWROCKET_FILE, CLASH_FILE]:
-        path.parent.mkdir(parents=True, exist_ok=True)
-
-    source = fetch_source()
-    nodes = extract_nodes(source)
-    unique = deduplicate(nodes)
-
-    history = read_json(HISTORY_FILE, {})
-    report = {
-        "time": now(),
-        "source": SOURCE_URL,
-        "source_nodes": len(nodes),
-        "unique_nodes": len(unique),
-        "tested": 0,
-        "success": 0,
-        "failed": 0,
-        "results": []
-    }
-
-    stable_nodes = []
-
-    for key, node in unique.items():
-        history.setdefault(key, {
-            "tag": node.get("tag"),
-            "success_streak": 0,
-            "failure_streak": 0,
-            "stable": False,
-            "last_seen": None
-        })
-
-        record = history[key]
-        record["tag"] = node.get("tag")
-        record["last_seen"] = now()
-
-        ok, latency, error = test_node(
-            source.get("outbounds", []), node
-        )
-
-        report["tested"] += 1
-        if ok:
-            report["success"] += 1
-            record["success_streak"] += 1
-            record["failure_streak"] = 0
-            if record["success_streak"] >= STABLE_SUCCESS_ROUNDS:
-                record["stable"] = True
-        else:
-            report["failed"] += 1
-            record["failure_streak"] += 1
-            record["success_streak"] = 0
-            if record["failure_streak"] >= FAILED_ROUNDS_TO_REMOVE:
-                record["stable"] = False
-
-        report["results"].append({
-            "id": key,
-            "tag": node.get("tag"),
-            "type": node.get("type"),
-            "success": ok,
-            "latency_ms": latency,
-            "error": error
-        })
-
-        if record["stable"] and ok:
-            stable_nodes.append(node)
-
-    # 删除长期未在来源中出现的历史条目不做自动处理，保留历史
-    HISTORY_FILE.write_text(
-        json.dumps(history, ensure_ascii=False, indent=2),
-        encoding="utf-8"
-    )
-    REPORT_FILE.write_text(
-        json.dumps(report, ensure_ascii=False, indent=2),
-        encoding="utf-8"
-    )
-
-    sr_lines = []
-    clash_nodes = []
-
-    for node in stable_nodes:
-        link = to_shadowrocket(node)
+def write_subscriptions(successful_nodes):
+    sr_lines, clash_nodes = [], []
+    for node in successful_nodes.values():
+        link = shadowrocket_link(node)
+        proxy = clash_proxy(node)
         if link:
             sr_lines.append(link)
-        clash_nodes.append(to_clash(node))
+        if proxy:
+            clash_nodes.append(proxy)
 
-    SHADOWROCKET_FILE.write_text(
-        "\n".join(sr_lines) + ("\n" if sr_lines else ""),
+    if not sr_lines or not clash_nodes:
+        raise RuntimeError(
+            "订阅生成失败：成功节点转换后为空。"
+            f"Shadowrocket={len(sr_lines)}, Clash={len(clash_nodes)}"
+        )
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    SR_FILE.write_text("\n".join(sorted(set(sr_lines))) + "\n", encoding="utf-8")
+    names = [item["name"] for item in clash_nodes]
+    clash_doc = {
+        "proxies": clash_nodes,
+        "proxy-groups": [{
+            "name": "自动选择", "type": "select",
+            "proxies": names + ["DIRECT"]
+        }],
+        "rules": ["MATCH,自动选择"]
+    }
+    CLASH_FILE.write_text(
+        yaml.safe_dump(clash_doc, allow_unicode=True, sort_keys=False),
         encoding="utf-8"
     )
+    return len(set(sr_lines)), len(clash_nodes)
 
-    try:
-        import yaml
-        clash_doc = {
-            "proxies": clash_nodes,
-            "proxy-groups": [{
-                "name": "自动选择",
-                "type": "select",
-                "proxies": [x["name"] for x in clash_nodes]
-            }],
-            "rules": ["MATCH,自动选择"]
-        }
+def main():
+    if not shutil.which("sing-box"):
+        raise RuntimeError("环境中没有 sing-box")
+    if not shutil.which("curl"):
+        raise RuntimeError("环境中没有 curl")
+
+    DATA.mkdir(parents=True, exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
+
+    nodes = extract_nodes(fetch_source())
+    if not nodes:
+        raise RuntimeError("FoxDetector 没有提供可处理的节点")
+
+    state = load_json(STATE_FILE, {"keys": [], "cursor": 0, "successful": {}})
+    keys = state.get("keys") or []
+    cursor = int(state.get("cursor", 0))
+    successful = state.get("successful") or {}
+
+    if not keys:
+        keys = list(nodes.keys())
+        cursor = 0
+        successful = {}
+
+    batch = keys[cursor:cursor + BATCH_SIZE]
+    results = {}
+
+    def run_one(key):
+        node = nodes.get(key)
+        if node is None:
+            return key, {"ok": False, "latency_ms": None, "error": "source node missing"}
+        return key, test_node(node)
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as executor:
+        futures = [executor.submit(run_one, key) for key in batch]
+        for future in as_completed(futures):
+            key, result = future.result()
+            results[key] = result
+            if result["ok"] and key in nodes:
+                successful[key] = nodes[key]
+
+    tested = len(results)
+    passed = sum(1 for item in results.values() if item["ok"])
+    failed = tested - passed
+    cursor += len(batch)
+    round_completed = cursor >= len(keys)
+
+    sr_count = clash_count = 0
+    if successful:
+        sr_count, clash_count = write_subscriptions(successful)
+    else:
+        SR_FILE.write_text("", encoding="utf-8")
         CLASH_FILE.write_text(
-            yaml.safe_dump(
-                clash_doc, allow_unicode=True, sort_keys=False
-            ),
+            yaml.safe_dump({"proxies": [], "proxy-groups": [], "rules": []}, sort_keys=False),
             encoding="utf-8"
         )
-    except ImportError:
-        print("缺少 PyYAML，未生成 Clash 文件")
 
-    print(json.dumps({
-        "tested": report["tested"],
-        "success": report["success"],
-        "failed": report["failed"],
-        "stable": len(stable_nodes),
-        "shadowrocket_lines": len(sr_lines)
-    }, ensure_ascii=False))
+    report = {
+        "source": SOURCE_URL,
+        "source_unique_nodes": len(nodes),
+        "batch_size": len(batch),
+        "batch_tested": tested,
+        "batch_success": passed,
+        "batch_failed": failed,
+        "round_completed": round_completed,
+        "round_progress": f"{min(cursor, len(keys))}/{len(keys)}",
+        "successful_nodes_accumulated_this_round": len(successful),
+        "shadowrocket_subscription_nodes": sr_count,
+        "clash_subscription_nodes": clash_count
+    }
+    save_json(REPORT_FILE, report)
+
+    if round_completed:
+        save_json(STATE_FILE, {"keys": [], "cursor": 0, "successful": {}})
+    else:
+        save_json(STATE_FILE, {
+            "keys": keys, "cursor": cursor, "successful": successful
+        })
+
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    if not successful:
+        raise RuntimeError("本批及本轮累计没有成功节点，订阅为空")
+    if sr_count == 0 or clash_count == 0:
+        raise RuntimeError("至少一种订阅没有生成节点")
 
 if __name__ == "__main__":
     main()
