@@ -1,0 +1,4011 @@
+{
+  "time": "2026-12-07T04:23:30.513891+00:00",
+  "source": "https://sub.foxdetector.com/en/top500/sing-box.json",
+  "source_nodes": 500,
+  "unique_nodes": 500,
+  "tested": 500,
+  "success": 458,
+  "failed": 42,
+  "results": [
+    {
+      "id": "201bbd1d16df095bc61a811ab6095f83a7b150d2d5bd2d119023b6a5e8730d14",
+      "tag": "🇺🇸 United States · QZ3R",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 44,
+      "error": null
+    },
+    {
+      "id": "9f0174d26453445808eb7e5e0439324635d74568f95581ed914a739d76439ddb",
+      "tag": "🇫🇷 France · WMDE",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 396,
+      "error": null
+    },
+    {
+      "id": "947ec11f0ba809abbeff6e5248c12228ac38ebf4f2fb2adedc95de0b9e0d6674",
+      "tag": "🇺🇸 United States · HQEH",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 33,
+      "error": null
+    },
+    {
+      "id": "a97b6ff4df540f0dc02badb4e6a8a8a046fc7e9243b59b8117fc928a4a0dac08",
+      "tag": "🇺🇸 United States · HQ86",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 33,
+      "error": null
+    },
+    {
+      "id": "69bd70109350f41a6345ba378f2d60a1ef8f6f905cdc57ecee342f607b02f3a9",
+      "tag": "🇺🇸 United States · 9K48",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 118,
+      "error": null
+    },
+    {
+      "id": "c18411a705c09b4a326414fd847d5e20509d3fcf92ccd7f4396cce71191d2616",
+      "tag": "🇺🇸 United States · S2BZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 31,
+      "error": null
+    },
+    {
+      "id": "158373c093d3aac6bcf99837dd1ea8dd9b2eb5f6655a79db7657a2b14cdad73f",
+      "tag": "🇩🇪 Germany · XZM1",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 391,
+      "error": null
+    },
+    {
+      "id": "b2d41125b8e35c5f8c8f973fd8c4c0b3c34bffdd4883994a42508ac031835983",
+      "tag": "🇺🇸 United States · 9CHT",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 38,
+      "error": null
+    },
+    {
+      "id": "8e24f7d96862c5e43da2e32d48f3285db457b03665ce6d7172674eb4f5de8611",
+      "tag": "🇺🇸 United States · 8YWV",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 43,
+      "error": null
+    },
+    {
+      "id": "d4ab9b485a3a644b2d93dbedd87235617bd34588db28db3173fd77eea4664162",
+      "tag": "🇫🇷 France · 5SNJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 396,
+      "error": null
+    },
+    {
+      "id": "7c05dd958940c970efa7600a8128f84b0e9b4e1730205006aab1fb20e4c0f0f3",
+      "tag": "🇺🇸 United States · 4Q9D",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 45,
+      "error": null
+    },
+    {
+      "id": "269b2d341e4f202f189807321e37f11dccddb29b55d09393069028ca6a7e83af",
+      "tag": "🇪🇸 Spain · FH3V",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 494,
+      "error": null
+    },
+    {
+      "id": "3075fbea9d6586833fa824c3f2139497c436abb45be5a6ca837844b851c9fe1a",
+      "tag": "🇺🇸 United States · WM3X",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 36,
+      "error": null
+    },
+    {
+      "id": "d0e5fc5c49a4ad448264d6215c15f54898d0933b212d455e747ecfb7a36e02d2",
+      "tag": "🇺🇸 United States · Q27B",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 29,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "f95b7e83f6804c7f0922a1d189af83797e59c8489534701b2eb1f52f70012903",
+      "tag": "🇬🇧 United Kingdom · B84Q",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 257,
+      "error": null
+    },
+    {
+      "id": "2d9be0143804d8e9de58753e0fd629b8e93f455fa463770ab400efa84b3440f4",
+      "tag": "🇺🇸 United States · Z4DG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 46,
+      "error": null
+    },
+    {
+      "id": "579b36f5b9613e0105a9328a804656fcc0a26811c11c501fbc90429cca8f1ba7",
+      "tag": "🇫🇷 France · ZPXD",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 384,
+      "error": null
+    },
+    {
+      "id": "f1de602526e3506f5f7a3e9cf2226110fa0e9fef6a5f9d37bf345044b682df66",
+      "tag": "🇺🇸 United States · 68N5",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 46,
+      "error": null
+    },
+    {
+      "id": "8d838014900826ab412f703300e7c8d0172fba933249a6a5722804b5d0f2fe13",
+      "tag": "🇨🇦 Canada · QYVW",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 100,
+      "error": null
+    },
+    {
+      "id": "dbe818e81b13d1f3444a467a77b8f27fb3fdb36ff1a03e7bba8cecff44df9a6a",
+      "tag": "🇺🇸 United States · 9TAJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 234,
+      "error": null
+    },
+    {
+      "id": "006ec5cfe95f6161e0408187d861a16b31868d3cac25875880f7f4b024f0a811",
+      "tag": "🇺🇸 United States · TH9Z",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 36,
+      "error": null
+    },
+    {
+      "id": "fe62b62e47afbc11de020ce947833b442df63635123924dd3ea88b96e2270945",
+      "tag": "🇫🇷 France · 6HPA",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 398,
+      "error": null
+    },
+    {
+      "id": "e149042230a8aa89e81d509167cb487174c8da024125757cefefb3cd29c3a6eb",
+      "tag": "🇨🇦 Canada · QPQV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "d1d7e177582f0ee3175857cb5feece241c1db6d2b358053f2d7f5be492eb6b93",
+      "tag": "🇬🇧 United Kingdom · S7YW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 257,
+      "error": null
+    },
+    {
+      "id": "273c33fa27d9fe476ba827098c6e21d426693b3ecd13134650b4c14991360890",
+      "tag": "🇺🇸 United States · 06DN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 43,
+      "error": null
+    },
+    {
+      "id": "cc424b752a4ab9e8a07f64098781a02e2291ecb0a7d744acc5d020abf23eef6c",
+      "tag": "🇫🇷 France · GY3Y",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 390,
+      "error": null
+    },
+    {
+      "id": "35bfc9109f63fe3a31960a3de5c3852919156845ab5989401504a503a60c3200",
+      "tag": "🇫🇷 France · 8WZG",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 415,
+      "error": null
+    },
+    {
+      "id": "dd23b967b425ff1214470a6b4601505bcb63de49278f73a27bfaca0e9e64222b",
+      "tag": "🇨🇦 Canada · 6MFT",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 62,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "4caa5084336e2f7d7b2c2f84b418f0da6e723a15f9633b01e1efeb07b32d050a",
+      "tag": "🇺🇸 United States · SW7J",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 57,
+      "error": null
+    },
+    {
+      "id": "496c55e137f2f258707a7c227e0387702569bdafa96fe3a6134550a950ead89c",
+      "tag": "🇫🇷 France · WSPM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 401,
+      "error": null
+    },
+    {
+      "id": "b6ad420999268ea4685a31ee1f0d8b1086849dc2708bc77bf2a4cc95e97aec42",
+      "tag": "🇺🇸 United States · 8RDG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 44,
+      "error": null
+    },
+    {
+      "id": "1175723c17a0416e2c99a3286996e16dc02bbc5d2807c70af5f5e02ed1628c36",
+      "tag": "🇺🇸 United States · C8ZM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 46,
+      "error": null
+    },
+    {
+      "id": "2eb7f3b64a1987116831be6c4dcfc3db5e58b82ac09e27778548e1985979435e",
+      "tag": "🇺🇸 United States · DABP",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 295,
+      "error": null
+    },
+    {
+      "id": "d54d213303ca43f2ee44e703dc78232bc642489aa897c0af9bace213ffe07c82",
+      "tag": "🇺🇸 United States · 08Y1",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 33,
+      "error": null
+    },
+    {
+      "id": "2eab02ae0994a5f34ba9f051fbbd0aca0ae775fd892e39a820835da9c4079900",
+      "tag": "🇺🇸 United States · G94T",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 35,
+      "error": null
+    },
+    {
+      "id": "6ea436246d31053dba26f0851a79d7d5e75c1cb71f2098bc7404b607a6da8972",
+      "tag": "🇮🇹 Italy · TJPM",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 510,
+      "error": null
+    },
+    {
+      "id": "dc21f20893778a4d03a687d8ec7d4cbc473abd268e1e77fb6b81b7ef56a04e3b",
+      "tag": "🇺🇸 United States · V4JY",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 124,
+      "error": null
+    },
+    {
+      "id": "54645bc6833f95c6022e06af2820028a6304ca098d24da6addf5de16b8174a53",
+      "tag": "🇬🇧 United Kingdom · 2SAR",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 258,
+      "error": null
+    },
+    {
+      "id": "60df7915a2cea4fab8bc9138e61acf90ce16b636dbb94dad5f127e539d525eb4",
+      "tag": "🇺🇸 United States · GFTW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 222,
+      "error": null
+    },
+    {
+      "id": "d58e1084de07e64d4d541cf38b732f815a8aaf9b6f6000cdeeff450e74aef7b2",
+      "tag": "🇺🇸 United States · CD4F",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 37,
+      "error": null
+    },
+    {
+      "id": "759599ca7e40e11dc63e24ac4308a47e307222b1e0cc4b7984fb004a90b7671f",
+      "tag": "🇫🇷 France · YSHB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 402,
+      "error": null
+    },
+    {
+      "id": "d85e6bd403ad5bfc6249ab028131eb61ff98ee764c812a91e48d98521cfe4178",
+      "tag": "🇫🇷 France · H8A5",
+      "type": "vless",
+      "success": false,
+      "latency_ms": 307,
+      "error": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading\n"
+    },
+    {
+      "id": "0996990f12e229b6dfe86b12d64a96ddb8d63afdff9496ab3d0093c58d462d90",
+      "tag": "🇺🇸 United States · DG7S",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 47,
+      "error": null
+    },
+    {
+      "id": "11f493d06714883eaa324325a811e5b9cf77e0dc358c3e558151734e44737e3f",
+      "tag": "🇨🇦 Canada · C395",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 103,
+      "error": null
+    },
+    {
+      "id": "9462751f7e5bb01b91edbe4b67829c83ac703a1a62cb59132367f66f11734dfe",
+      "tag": "🇫🇷 France · GXDC",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 384,
+      "error": null
+    },
+    {
+      "id": "f0c6a5d3bc9a86edfb6cb521f6e05b8e79aa28d3dbd1caaec242ba7af3d1c01e",
+      "tag": "🇺🇸 United States · 31KG",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 31,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "6d9cff7e3a5137bae2b04012b8f9bd1e9662240d2b7da79bc33e063ee2c4649b",
+      "tag": "🇫🇷 France · BDWV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 392,
+      "error": null
+    },
+    {
+      "id": "347fbe9ac27e06a12692a1359db4be79d678b0906db6efcbb29ca2cd8a977dbf",
+      "tag": "🇨🇦 Canada · 38H5",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 56,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "10edc0d2d5d681ec6357b672f19a06c7a218560b19a20321f4fb894474b92caf",
+      "tag": "🇨🇦 Canada · QM1V",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "a95ae9376b3adee0195b0395c0baf2334a306e1d321b24be240b8c9298b09fee",
+      "tag": "🇨🇦 Canada · V1B4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 106,
+      "error": null
+    },
+    {
+      "id": "25557f01f5ec2f9016d8ebd7b7bf05c660fa86e1fce4e102d4d21c0476d6d09f",
+      "tag": "🇺🇸 United States · R2VT",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 54,
+      "error": null
+    },
+    {
+      "id": "ca68c168c4c57267c4c87b20a4a6290b5a70e57e14df26ed6ceaa52fb7b92dc3",
+      "tag": "🇫🇷 France · J8NT",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 413,
+      "error": null
+    },
+    {
+      "id": "4d98fc4d61f80ec0bf13e8a0cefdf761dfd406094d0a3e13469a56f4d948e549",
+      "tag": "🇫🇷 France · TNFY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 400,
+      "error": null
+    },
+    {
+      "id": "4aca724640844fd141c5ef15e60aacf2c588c2141be0175f9895183bc2803e0c",
+      "tag": "🇺🇸 United States · SJ2G",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 44,
+      "error": null
+    },
+    {
+      "id": "192c586cbb1cfb0d8bc6856eea267bc0b143ad32163ce9373d8503463e4ca815",
+      "tag": "🇨🇦 Canada · DK01",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 58,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "6209d14dea51ff8094a8173fa25a1ef012c0643c811d3889b1d210faa7e3c4ae",
+      "tag": "🇨🇦 Canada · 6GQK",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 64,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "a80ea4c2fa5b13664fca17a11df7db5684f49f9824fec3c198eb10d032ba1b95",
+      "tag": "🇫🇷 France · YT2S",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 395,
+      "error": null
+    },
+    {
+      "id": "82b52c786df638068e2e6dba19e09028ac11f6489aaf7921d524d6d8448fc536",
+      "tag": "🇨🇦 Canada · 7W3X",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 104,
+      "error": null
+    },
+    {
+      "id": "6fbadf845626aa280257116ffbbcc3a72a294139db895dfaf923229883539ec3",
+      "tag": "🇺🇸 United States · M6Y7",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 136,
+      "error": null
+    },
+    {
+      "id": "cc95ca51d712b7f9aad2442c300d3ee8e8253f391c5a56b0e1016d373e23f323",
+      "tag": "🇫🇷 France · 3E46",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 389,
+      "error": null
+    },
+    {
+      "id": "00ce40b201921b47fb48f09c756382bb230a32ec088d5d80c36a0ed1aeb4f4bf",
+      "tag": "🇨🇦 Canada · GKDA",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "d1875647bd5281b62821f2215a0679fe8840f404f477b8d4db1de2bc49614fed",
+      "tag": "🇺🇸 United States · JKHV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 49,
+      "error": null
+    },
+    {
+      "id": "3dd5ac1aacb4018fef29ac3f0cea3f383abb972859d54248a7a8579e2e95a49e",
+      "tag": "🇺🇸 United States · XDFG",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 32,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "5200ac714bb09fc659eefdbe3cc135db6ae3d861cd1ab31f4ef49444d0e609aa",
+      "tag": "🇺🇸 United States · RF7M",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 634,
+      "error": null
+    },
+    {
+      "id": "837f33883db1e36c052fceef325bb45054ef1c96d370ebdb82f278c891b4cbb6",
+      "tag": "🇨🇦 Canada · D33K",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 64,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "ce172d69f5bbb8477df91bf1e3c7faa74a29854c329ee7c787f93f80ce315841",
+      "tag": "🇿🇦 South Africa · 5AFX",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 651,
+      "error": null
+    },
+    {
+      "id": "7148c2f911c5c9668bf6ccd62493bf47e291c5709ee55ea4c98729b42b6eaa34",
+      "tag": "🇫🇷 France · YAF2",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 387,
+      "error": null
+    },
+    {
+      "id": "3b6f46e07809e0b8f0cb8443465d9853fdb9ffef2299493b78efce33a9375bd8",
+      "tag": "🇨🇦 Canada · DBD0",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "03955dc88dc0095fbb5529a9a0a77594aa8abd1c7d42f682b06d789dfd6a3734",
+      "tag": "🇺🇸 United States · T8AB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 5126,
+      "error": null
+    },
+    {
+      "id": "3e246856699971c5fabf8ab1434cd48fa57f5899ca983a28f8b2eb496fccccd5",
+      "tag": "🇺🇸 United States · TJ5S",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 118,
+      "error": null
+    },
+    {
+      "id": "30917201f1a274714913c2c507177587464c7726698f115451b68aacee5d8ac8",
+      "tag": "🇺🇸 United States · FQ49",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 222,
+      "error": null
+    },
+    {
+      "id": "67e5afe89beda50418c37d86758da8466adda10fcfb8ff5f9a2009ba84f4c4d9",
+      "tag": "🇩🇪 Germany · YD93",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 294,
+      "error": null
+    },
+    {
+      "id": "652a8d4336fa08c07c6c3754b28b86daf511ac8a6b58a5cf4bf7663fdb2cbdc8",
+      "tag": "🇬🇧 United Kingdom · AVN6",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 267,
+      "error": null
+    },
+    {
+      "id": "93bbfdf2c22b4aef948560af63b60425d8dbd8711b3f827bac5d4dd7b9c0f007",
+      "tag": "🇫🇷 France · EBJB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 394,
+      "error": null
+    },
+    {
+      "id": "0413b306ff2bfeecb2ae916de643eb584b5943ed0fa52fb69f88c4d840410302",
+      "tag": "🇫🇷 France · 98QF",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 392,
+      "error": null
+    },
+    {
+      "id": "105d8a7de23c6c376c4fb4717b3d6bbdc3c6735a52f6028c54083dd80ef4d33a",
+      "tag": "🇩🇪 Germany · 777Z",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 389,
+      "error": null
+    },
+    {
+      "id": "10b941c29f69c2d0c82d211ca12673a9550d94017545a1c62699eb4bc7486245",
+      "tag": "🇨🇭 Switzerland · AGF8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 439,
+      "error": null
+    },
+    {
+      "id": "9a15e5e892e92ff9794affd1aed38242dab021eb45c5859e77264360906505fb",
+      "tag": "🇺🇸 United States · AVZX2",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 104,
+      "error": null
+    },
+    {
+      "id": "14b2a35a204a9e37a1ab4ae9b8acc6f300f1e72bddd299f10be0cc0fea3ae930",
+      "tag": "🇨🇦 Canada · 54N4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 98,
+      "error": null
+    },
+    {
+      "id": "0d7583cb700ceb61171b0831d44f7a2b3bf4e0c60840605ed38babc199774914",
+      "tag": "🇨🇦 Canada · WB2A",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 104,
+      "error": null
+    },
+    {
+      "id": "945bab2ce81f4ca5aa4e8fd8a6aa9387322d2f92464bfe6e636336bf4d005e8e",
+      "tag": "🇫🇷 France · 2W5M",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 402,
+      "error": null
+    },
+    {
+      "id": "2a017a8013bf91b416fbb8f637a81d4091ea7159bcfd030b0e9e36bfbb014032",
+      "tag": "🇨🇦 Canada · SJ50",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 63,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "479df091cae734828ecb09cb4100803c05995f3d3f89630c19af7350ff1ac460",
+      "tag": "🇺🇸 United States · VXHZ",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 30,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "0a3aec4e9e292dda46db84623d1e86f70ae6699faf39dc2b67b118bbbf324dcc",
+      "tag": "🇺🇸 United States · QZXG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 241,
+      "error": null
+    },
+    {
+      "id": "060267d105d4dec3bc110c51af9b8055cba613e2721f74055bdbcca3a8b88415",
+      "tag": "🇺🇸 United States · MFBB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 54,
+      "error": null
+    },
+    {
+      "id": "91941f5f521c98ab550f186a1a65d24b6e2859b474dd8411eccb4c9dd75f0a59",
+      "tag": "🇺🇸 United States · 1Y2J",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 45,
+      "error": null
+    },
+    {
+      "id": "b7c1ab0d689761455ac60f30de3694eb8c0dd0b196c54c6c4cd2b84dd2d28a5e",
+      "tag": "🇩🇪 Germany · G37S",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 1581,
+      "error": null
+    },
+    {
+      "id": "e8fe8858bee709c978c35040dd398d4bad1abad78673c62c3ce4b62d1f7e6805",
+      "tag": "🇫🇷 France · CXJC",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 393,
+      "error": null
+    },
+    {
+      "id": "8d510d03fcfa1ad90186154728e94eef1c4a9b6a51dc62cd89a81b1635ecca0d",
+      "tag": "🇮🇹 Italy · KZ23",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "270171cebde8d30949c18cd705a831d2e634baf017f6e411425def249eee613d",
+      "tag": "🇬🇧 United Kingdom · HJJ3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 261,
+      "error": null
+    },
+    {
+      "id": "451b67c22269f0493df79b5be55ea0f9d580c97ba7fa9211d120faa4c3b14ddf",
+      "tag": "🇫🇷 France · 88YQ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 395,
+      "error": null
+    },
+    {
+      "id": "6114d71873b3a6f54bb049a18f9165d1b1b5fb92680f06362c576b916d23e15e",
+      "tag": "🇺🇸 United States · GDQD",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "af93f03f32f148df9d4151c0eb110f5c83ffe7aad0433ba7b2103a7e8bbfb590",
+      "tag": "🇺🇸 United States · XCSV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 107,
+      "error": null
+    },
+    {
+      "id": "1e9f8bcc6325cea887005d652904d38b39e4e97880b164c82fb30acdc741d0dc",
+      "tag": "🇫🇷 France · S8NY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 390,
+      "error": null
+    },
+    {
+      "id": "8bdadf881e31efd9faa0f3996b6e682a75dda8e6006e16b981c94423698750aa",
+      "tag": "🇺🇸 United States · 6616",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 43,
+      "error": null
+    },
+    {
+      "id": "17113fa72e7adfbd0526faa2a1b750c7f34625118d324e0ed709b6d6c9dc2e0a",
+      "tag": "🇺🇸 United States · Z4JN",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 212,
+      "error": null
+    },
+    {
+      "id": "7e72fa75475ab1f87244c3bb0472fe7c1dba6116b4835bc3a6056f67dc18047b",
+      "tag": "🇺🇸 United States · YA3A",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 45,
+      "error": null
+    },
+    {
+      "id": "ef076dc66f438a5781dff6c5a02e1147bf6effc515b017751da74066ae901c5d",
+      "tag": "🇨🇦 Canada · N6XG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "654985226b995a7916c97bcaf81520ed312f5a815f4ce0f74afad55b60e9b518",
+      "tag": "🇺🇸 United States · JYEV",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 39,
+      "error": null
+    },
+    {
+      "id": "3df0d3920f662a43a8308d95b383d71aba2ac3f9459eb1f0213a2ae765fb1be0",
+      "tag": "🇨🇭 Switzerland · 0X09",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 438,
+      "error": null
+    },
+    {
+      "id": "893f5ebc71cc316d8fda2c4f9b85d6072e7d3a6c7ddd1cfd8e4e3e4718c346fb",
+      "tag": "🇺🇸 United States · 7TJC",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 200,
+      "error": null
+    },
+    {
+      "id": "7949197dc324f518a1c8e1ddf283af3d1c235f9d6ab8ece170aadcdfe180330a",
+      "tag": "🇨🇦 Canada · X8QX",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 104,
+      "error": null
+    },
+    {
+      "id": "937383f4991c339b7a62f3dc5359bff6f76bc9423740aeade28fcfe7ce360a6a",
+      "tag": "🇺🇸 United States · ZT3N",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 33,
+      "error": null
+    },
+    {
+      "id": "c19d9dc206b570fdfe72bef1d9a761a7d69c7f41af3d21b91588a99887a8f4bd",
+      "tag": "🇫🇷 France · 4SEY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 383,
+      "error": null
+    },
+    {
+      "id": "98cfe1d0ce1481b8bc505cae55d220156a4732091b60107ebca3484daaaae273",
+      "tag": "🇬🇧 United Kingdom · 0NDY",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 261,
+      "error": null
+    },
+    {
+      "id": "6d2284d4677634f16c3a99b6d7f77c13ade3cee261435474fbdb8fc3d625a93a",
+      "tag": "🇫🇷 France · 290E",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 293,
+      "error": null
+    },
+    {
+      "id": "f0172c06fcff90528b122dd739a8068b668ddde0638e0943c8801f0ceb0d739d",
+      "tag": "🇬🇧 United Kingdom · WETG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 258,
+      "error": null
+    },
+    {
+      "id": "daa17747c1fa1eb78efc77e486ba65e8800dc2bbe83d177908d8c8b714c2b118",
+      "tag": "🇫🇷 France · HAYP",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 387,
+      "error": null
+    },
+    {
+      "id": "7e5bb5186f0c96afd4370610db8ef020d72658272eb6412c21d8c9ee44951a8f",
+      "tag": "🇫🇷 France · Z3M4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 412,
+      "error": null
+    },
+    {
+      "id": "fa908d9c36e4e94f483ac9ae1faf76f6f3bc0bca6e3cb0adec4ffd6ecc523896",
+      "tag": "🇨🇭 Switzerland · G5V3",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 439,
+      "error": null
+    },
+    {
+      "id": "f01b0cb1cf46625c93e1f784a4852a08a7a11f738f0f50c1534ca6516caec644",
+      "tag": "🇺🇸 United States · TETY",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 312,
+      "error": null
+    },
+    {
+      "id": "220d61af4140b1ce968f423e58dd564f1b041ba4e4c65792507c0a4fa4a8344c",
+      "tag": "🇺🇸 United States · P4XN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 282,
+      "error": null
+    },
+    {
+      "id": "f2cf507459232c66d9a7fccf8757c5bc7bda242fc4487217239450217565c383",
+      "tag": "🇨🇦 Canada · ENRG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 101,
+      "error": null
+    },
+    {
+      "id": "372b3044896764359641c3d2f026f413dd9c4ae7af4f907ca2892dcbdb3ccc52",
+      "tag": "🇺🇸 United States · SK5E",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 118,
+      "error": null
+    },
+    {
+      "id": "ceaf67f9dbfd15425d598c5e231c9455db43f29f634c5422e1e2beb9dd9e19c6",
+      "tag": "🇨🇦 Canada · DT9J",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 93,
+      "error": null
+    },
+    {
+      "id": "35caf6046f713afc3b22d7ebe6622e73f108bcec6dcd7122969710c32b656dfd",
+      "tag": "🇺🇸 United States · TVAP",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 237,
+      "error": null
+    },
+    {
+      "id": "e406ad0a9f9aafa2ca41e445f4b85d83d497070d1d94f1031d7471b1234524ef",
+      "tag": "🇨🇭 Switzerland · ZNSA",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "468b0b2cfed9a4ae362dd94bf021b2dcdddf0d414fbe309d4cd5dd585f9c483b",
+      "tag": "🇨🇭 Switzerland · 3VJ8",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "b486b5f3d860e7a93700d713009fe6afdc28ae4b00dc275ee9856f2bceb79f7c",
+      "tag": "🇨🇦 Canada · JPBZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 109,
+      "error": null
+    },
+    {
+      "id": "d3ea12d823d5899be2262f2c36082d3d2c1a4070196b8c424011694167648ef0",
+      "tag": "🇨🇦 Canada · K7JJ",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 58,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "985af5414b3f703061f40ae0d24a64498085540a1e904f12c9515761c0b9c505",
+      "tag": "🇨🇦 Canada · 7NV9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "d0a210fae582d71342ca801802eeaa1a1e7136b49a1738cf834a206e560330a2",
+      "tag": "🇺🇸 United States · GB2N",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 43,
+      "error": null
+    },
+    {
+      "id": "d1116e2020701ec46b174750c9acb76c4edeab5e1dc8106f13f96bdb72cd6c41",
+      "tag": "🇨🇦 Canada · 2J99",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 61,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "63bef1ca197ea1a253ae51855fc1bcc8828852d56eae0ec8d34cdf10dc2addd9",
+      "tag": "🇨🇦 Canada · 1050",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 91,
+      "error": null
+    },
+    {
+      "id": "c925c22a33d63963247ff9cdbb95012e51241a09644a3fe8e009e2c04b063ab6",
+      "tag": "🇫🇷 France · 2VD8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 395,
+      "error": null
+    },
+    {
+      "id": "da79535663d980d64050083887b1cdae7133af385f8727bf74f9e1e880325a02",
+      "tag": "🇫🇷 France · HKXX",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 388,
+      "error": null
+    },
+    {
+      "id": "f55a9c1eb695f1dd36eb11313f652d5a9236a3e692de8de6048ccf91cec33bd5",
+      "tag": "🇺🇸 United States · ZRAD",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 1109,
+      "error": null
+    },
+    {
+      "id": "148df8747cd6bf1b873494fb601f12225f9707c637929c4aec4d93da6903cb70",
+      "tag": "🇳🇱 Netherlands · 4HQN",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 279,
+      "error": null
+    },
+    {
+      "id": "c10889fa2fa8974f70c126159ce7145242f064ceb42f3a6e545477337d0eb3b6",
+      "tag": "🇨🇦 Canada · 200V",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "035ae5adaeb23f6314a98f30109ea6f98e9493202749914ef90e89b30c6b48be",
+      "tag": "🇫🇷 France · YXJZ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 388,
+      "error": null
+    },
+    {
+      "id": "7adba82a3640f8dc3535cdee35051e49baba0963fc193b83a37ad0db934f185e",
+      "tag": "🇫🇷 France · R0GG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 293,
+      "error": null
+    },
+    {
+      "id": "66de1caeccafe1cc028717fa3709356fb838040758b1b7c62bb9a6d77c1df328",
+      "tag": "🇺🇸 United States · BBFY",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 100,
+      "error": null
+    },
+    {
+      "id": "b7e821585bf9295b078153eae830e3cb3a7a4e5b971b3a8655b77dfaccc2511a",
+      "tag": "🇺🇸 United States · VRMY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 287,
+      "error": null
+    },
+    {
+      "id": "67dca5074668f514e39de92d762cccd80e4c69055108f33426d13785dde573c2",
+      "tag": "🇩🇪 Germany · 7BCM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 390,
+      "error": null
+    },
+    {
+      "id": "60a080e2e461e13977988ce6f5d4c120e1aa21b6dd0beab3a9941382cdcc6235",
+      "tag": "🇺🇸 United States · 3K2Y",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 39,
+      "error": null
+    },
+    {
+      "id": "c7329c291f1c2033941ed01a313348a013e02676b412f129dc5b1efae440e1f9",
+      "tag": "🇺🇸 United States · RDTD",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 30,
+      "error": null
+    },
+    {
+      "id": "5f0776208960f6aebcc3204ed99121b85c26d5a1ebf57ce43581da08650bc399",
+      "tag": "🇫🇷 France · 5WKB",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 288,
+      "error": null
+    },
+    {
+      "id": "2d3f7ab9d4d946a934a95f3918cfa89894f31d0c58c5f8a6035dbe4f6df81a7e",
+      "tag": "🇺🇸 United States · B9DX",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 31,
+      "error": null
+    },
+    {
+      "id": "836996ebf3ab7db21f828fea8725b365f2faaedf2babcdb406e083adcc053d50",
+      "tag": "🇩🇪 Germany · E8GA",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 298,
+      "error": null
+    },
+    {
+      "id": "b140faa71a8f612d264e1155852379dc2752aff1e38fc021d3e84bb4a382c851",
+      "tag": "🇫🇷 France · 2YWQ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 282,
+      "error": null
+    },
+    {
+      "id": "d097a41734cec6dc8769fe136a3bbd7fc0da2ee438cbcef784270cd3f5d6dc41",
+      "tag": "🇮🇹 Italy · XQ8R",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 333,
+      "error": null
+    },
+    {
+      "id": "2246fa16a635d57b597cd197b78ed03ccaabdf9fc47cac0f7dd84e1559cdcb31",
+      "tag": "🇫🇷 France · A69Q",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 399,
+      "error": null
+    },
+    {
+      "id": "e86333fa804164d71d590458dcd6f2b4f8b6d27d905df7f7a601eba357ab2686",
+      "tag": "🇩🇪 Germany · 08Y7",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 546,
+      "error": null
+    },
+    {
+      "id": "89631b699f971e98360af8feaa0daf3a42b9164b505e1e92ad78e60879cc8c2e",
+      "tag": "🇺🇸 United States · MYZW",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 47,
+      "error": null
+    },
+    {
+      "id": "cbda80bb7891700eedf623c39cfb12d6ae9d5b412b51ec87b442d64faaf1326c",
+      "tag": "🇬🇧 United Kingdom · AH08",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 261,
+      "error": null
+    },
+    {
+      "id": "b867460c40534a5039502a2f2ef667eed1b91be5d639ae4ea9be14950d302094",
+      "tag": "🇫🇷 France · 58HS",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 397,
+      "error": null
+    },
+    {
+      "id": "61b60b473032b81ce0c3baea99f6220731f38a1ec0299a0a190b4293add3e361",
+      "tag": "🇨🇦 Canada · X8K6",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 104,
+      "error": null
+    },
+    {
+      "id": "6627751f8387a9b70e5931aa1d3c9f1dd5d528aaa5d161560a6088797efcb3f3",
+      "tag": "🇮🇹 Italy · 4FKQ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 333,
+      "error": null
+    },
+    {
+      "id": "c4a6a6ba825e9a7e360c4e49bd202889744bcaf9016e2eb0af25059680690a99",
+      "tag": "🇨🇦 Canada · WSPV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 107,
+      "error": null
+    },
+    {
+      "id": "e8a86fb61a7a9d21dae4a70d202092940e2d1d1ccaabd41adbfe0017a1432d59",
+      "tag": "🇫🇷 France · 4MN8",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 295,
+      "error": null
+    },
+    {
+      "id": "98e388ccf3b8e9c9d62925417ec632918596306c505e29f72ce8201770728a60",
+      "tag": "🇨🇦 Canada · R3DH",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "57385da36400f4cbd6222271fa6a47a4502985e7be48e970418bfb1cc50b5e99",
+      "tag": "🇨🇭 Switzerland · PGWF",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 329,
+      "error": null
+    },
+    {
+      "id": "a998c7dc25e18ea538ee112097761f994a4e8172c0bd60a97e2063d066a8d660",
+      "tag": "🇨🇦 Canada · EC9R",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 101,
+      "error": null
+    },
+    {
+      "id": "89fab6b7a44184cc62541ee85c8c6a1d8e5e96e99eeaf9e1d56cdb70706a7a3b",
+      "tag": "🇨🇦 Canada · ZXN2",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "04c356702bcfe29f51a6d1c6c44f59759922ed92e73c706a7299c1ab81224272",
+      "tag": "🇨🇦 Canada · MAPF",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 4523,
+      "error": null
+    },
+    {
+      "id": "402d3187e32a2c24b1e14b763f48b1b37b938d70fc8f76e5758ed1e5de469687",
+      "tag": "🇨🇭 Switzerland · C5VJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 328,
+      "error": null
+    },
+    {
+      "id": "c1a940cdd39e03840facb30c06a3ee2aa87904508303c8e3a64fc7026e261d90",
+      "tag": "🇫🇷 France · DRYH",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 291,
+      "error": null
+    },
+    {
+      "id": "42fb7e21047685ce3626b58d25bf169ae8a73027f649995df3ffcf2688a65ad2",
+      "tag": "🇮🇹 Italy · QJKS",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 334,
+      "error": null
+    },
+    {
+      "id": "ee7c9e6985009c9af9aeb986d7483324e3ffdc8af3a1b28dc5beecf5f60430c8",
+      "tag": "🇨🇭 Switzerland · 9PV3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "95e229dfa728f6c1bdb5037768e71db619892d69205450f6e645b503cb4fb514",
+      "tag": "🇪🇸 Spain · XASB",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 840,
+      "error": null
+    },
+    {
+      "id": "ef937241ff8a8b7b6a414d77e1b119e45bb8d47b8b8976422a1668e4f70d1791",
+      "tag": "🇺🇸 United States · 6JV1",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 36,
+      "error": null
+    },
+    {
+      "id": "64ee7094f36061f3ec80f1cc3ae5d0224c2cf811cdb9fa1c70299dfac8cc0946",
+      "tag": "🇨🇦 Canada · FR59",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 107,
+      "error": null
+    },
+    {
+      "id": "b8ed356ef448bf09427926857f4213803b4e80261c3dea085aab59ec8ea28a32",
+      "tag": "🇫🇷 France · WW2M",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 297,
+      "error": null
+    },
+    {
+      "id": "9f5a9254013c1346a6e010119ec2949049ce324782c798a48a43778713b64020",
+      "tag": "🇨🇭 Switzerland · 244M",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 440,
+      "error": null
+    },
+    {
+      "id": "005737dda32ae909127de99f35ba8e7788edf58255227172407d6aef64bc1f3d",
+      "tag": "🇺🇸 United States · W2ZX",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 250,
+      "error": null
+    },
+    {
+      "id": "98b46a8252940fd274cad8f5046e787dba79f610a5de706d00692ed5e9f19800",
+      "tag": "🇨🇭 Switzerland · ZHBC",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 325,
+      "error": null
+    },
+    {
+      "id": "4dbcccf7c948d40fe1615ac3aa64b9692639a12fd44b2f2ccdce7dd57a592311",
+      "tag": "🇨🇭 Switzerland · 6QXQ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "fa831d62cf8005646e53ecb9d411d1ebacee91d7540485bc331837eb52f1254f",
+      "tag": "🇫🇷 France · CTQG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 408,
+      "error": null
+    },
+    {
+      "id": "394602e6b0db2e60d2b5b6d60cf2de7dd97aecfb21bf7008bf940194001fa32e",
+      "tag": "🇨🇦 Canada · 33XT",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 62,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "430de0c46e324dd32e7f5df8470d53f0e0d9e4868236b417ce99e5627385a1de",
+      "tag": "🇫🇷 France · 113E",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 393,
+      "error": null
+    },
+    {
+      "id": "412bb887598995651f0d8700c8f77ee19815ea9de2cc415688109dc292257793",
+      "tag": "🇨🇦 Canada · 2T1E",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "8686455fee3667097fceaad89e313a5b5244593ec5de183a72c3cf1c2d3520b4",
+      "tag": "🇺🇸 United States · V1NN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 102,
+      "error": null
+    },
+    {
+      "id": "32af02d1f9c84be823220e28271938a2e7c63a285a820cdecc2ee54c4e51e07f",
+      "tag": "🇺🇸 United States · KV5P",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 50,
+      "error": null
+    },
+    {
+      "id": "e3338689b2eaedff037c39ba6c3b8204db2e493d76509de8de74858a8887e976",
+      "tag": "🇮🇹 Italy · 01YQ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "27c656be4d198a0723119ec8daf5c5c491dbba743710d2c8fc90a316372440e1",
+      "tag": "🇳🇱 Netherlands · BZ1H",
+      "type": "vless",
+      "success": false,
+      "latency_ms": 276,
+      "error": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading\n"
+    },
+    {
+      "id": "37a2bf8a43bdd76f00f5b63be5712fb09c744d40802da17afa30cb652f5f00ef",
+      "tag": "🇺🇸 United States · VDPH",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 121,
+      "error": null
+    },
+    {
+      "id": "fc4679ee2165fd060e6ac94b5869cb8310138a3ee305eff810909a8f5eec053d",
+      "tag": "🇫🇷 France · F9TC",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 398,
+      "error": null
+    },
+    {
+      "id": "c170325d108f9bd14f6314d1bf3a8abee82a17b6a0a8995ef1c953e7cb4fa7c4",
+      "tag": "🇨🇦 Canada · ZSXP",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 98,
+      "error": null
+    },
+    {
+      "id": "12884e4d14b1d4c615870a0e32f30de5d2e94024e909ec907955ee8c068bf01e",
+      "tag": "🇳🇱 Netherlands · BHPZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 321,
+      "error": null
+    },
+    {
+      "id": "cca41ee278a8debd4e1422d42973ecf4af8a8c2b80ab09d8544babe037bb648f",
+      "tag": "🇫🇷 France · 3YMB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 393,
+      "error": null
+    },
+    {
+      "id": "b6819c84dfd196e3fb283fb680a85239708523c9e9c7659da63e050beee1a0d9",
+      "tag": "🇫🇷 France · DTRJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 391,
+      "error": null
+    },
+    {
+      "id": "918b86652d0fa2364537b725127831359105c4b0042fcf64ad5c5bc745c0a517",
+      "tag": "🇺🇸 United States · CKFZ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 130,
+      "error": null
+    },
+    {
+      "id": "cbcdbeb84946a45ac939a915b443a8cc600e8896cdbb32422f370756d302a6bb",
+      "tag": "🇫🇷 France · 1T5V",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 403,
+      "error": null
+    },
+    {
+      "id": "9900ca09556f5e2185a85d32c26c03ea709f698c442d541a25f13a253c04a507",
+      "tag": "🇫🇷 France · TXE8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 403,
+      "error": null
+    },
+    {
+      "id": "8a5a67601ef6b52bcd2333e86064eace46302f32e0c730a3811bb8f714eb5476",
+      "tag": "🇨🇭 Switzerland · Y89E",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "65bbe87d394f2914d4691c2fbe0f7ae48973f99e52ade20e318e52135707da1b",
+      "tag": "🇮🇹 Italy · Y8MX",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "02906d9b62cd790d2e94d23d57992c4a67b8b79fd6cc9184f60200b7aaa95a44",
+      "tag": "🇫🇷 France · FFS0",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 392,
+      "error": null
+    },
+    {
+      "id": "519072b5ccc5ab654401a7191a0b4e8237a0fac8029b592fe6331bac37020d29",
+      "tag": "🇺🇸 United States · 3687",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 45,
+      "error": null
+    },
+    {
+      "id": "99018fa56f90bd57b16100fb769ff5af0fe29153cc9512ca3db63500df8005e0",
+      "tag": "🇺🇸 United States · CPNF",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "d2cd28a20748424d69c5752742f2bb63e3886bb18e9f1be0f1f4b25e6a72645b",
+      "tag": "🇨🇦 Canada · HDDK",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 100,
+      "error": null
+    },
+    {
+      "id": "c49cebf7f40ed5c58bbd186b63f2d50984815dbe5172ff2527d09b7b2ad13b07",
+      "tag": "🇨🇦 Canada · H6KA",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 98,
+      "error": null
+    },
+    {
+      "id": "5fa9d27ab8af197a901d709d71eae569b0e677ce0e048fc3349d29a75c3cdb8a",
+      "tag": "🇺🇸 United States · 4S0M",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 240,
+      "error": null
+    },
+    {
+      "id": "b3b31a98d8a732d1f551436bc5dfe9d2c4f65aadfefdb6486f5fb4244be0c7e2",
+      "tag": "🇮🇹 Italy · 0CEZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "8c68effd390ba65ec1633257269671da73c46479712d40bd1dcb36d2d50ae0d5",
+      "tag": "🇺🇸 United States · HE65",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 250,
+      "error": null
+    },
+    {
+      "id": "5fce334826ec21f195e7b565b0ce4d82f74cdc079ee48d012923ced8a8589238",
+      "tag": "🇩🇪 Germany · AGKM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 396,
+      "error": null
+    },
+    {
+      "id": "32a095d8201cfcbab278fb0dc380e7a95a6d650c9fcd821cd883bc385f9415f0",
+      "tag": "🇺🇸 United States · S21M",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 31,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "18af18faca7ba20cb094399d01a236ff0faadda2491bb40dab5f24522cc0e1ae",
+      "tag": "🇬🇧 United Kingdom · J1JT",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 260,
+      "error": null
+    },
+    {
+      "id": "f00c89832c72f235753a8375090c4e9e688fd74b491e28267f09a3850b8c0875",
+      "tag": "🇺🇸 United States · Y78C",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 29,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "9e300f80cabb48e390e1daa20b0a5005d1d6fc31d9e66f6e69d1b030cb36af10",
+      "tag": "🇫🇷 France · 9G6T",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 391,
+      "error": null
+    },
+    {
+      "id": "ae9e26fef7dbdf0e7db7ea580c2cb900dfca679f46f12779bc6e056334352dfb",
+      "tag": "🇺🇸 United States · BTKX",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "2b85fb4da5d7c8e6bd0dcf911d07d571b496bbcb7b39c40c447c6515b03d3d43",
+      "tag": "🇫🇷 France · XKVV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 398,
+      "error": null
+    },
+    {
+      "id": "23d92988137d2a5f018d95d340b54aa755232331ff2875e88beb43381c90a9dd",
+      "tag": "🇺🇸 United States · 3KQ3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 47,
+      "error": null
+    },
+    {
+      "id": "4de6515e8526354d11f3b37be6bf608c42e2c54efdeaeeb9df40bade48a1f692",
+      "tag": "🇫🇷 France · BD35",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 399,
+      "error": null
+    },
+    {
+      "id": "61de89bb495500d5b9012cfabf9e2c39ae811457afb721649c86de69dcd7273d",
+      "tag": "🇮🇹 Italy · 8ZFZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "62556356a29db1ae9b54a738eb97dc1d780c4fda8437ca2a4fb2757c15de38dd",
+      "tag": "🇨🇦 Canada · 5DY9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "463552f289012cb7acebb1cbf296050c5117d8bc8aa4ae2f2650f7b3a8ba3581",
+      "tag": "🇨🇦 Canada · A9S2",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 98,
+      "error": null
+    },
+    {
+      "id": "43524ab7f6fb473323297d49b34f6966c0cd5cdad0319e73f603ad49a5f5b3ae",
+      "tag": "🇨🇭 Switzerland · 63N4",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 329,
+      "error": null
+    },
+    {
+      "id": "abe6c84b1a61d855637c98262fc4c0b64b935a149e898dd0cfde8559314cb9d2",
+      "tag": "🇨🇦 Canada · W0JQ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 109,
+      "error": null
+    },
+    {
+      "id": "18269a112b62c98f6eb426d80218d1175d12be203bf141023efa4d0ad66a9502",
+      "tag": "🇺🇸 United States · VWT4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 275,
+      "error": null
+    },
+    {
+      "id": "7557e3e7960d546365a8f66faff7f6c11f82c7a61712cc66a68eade47429af04",
+      "tag": "🇨🇦 Canada · VFK9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 93,
+      "error": null
+    },
+    {
+      "id": "4432513cf62a6f98fd535c38d95ce6fa31102dbc41ac1618ab759bac54c07e34",
+      "tag": "🇺🇸 United States · 8PDB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 47,
+      "error": null
+    },
+    {
+      "id": "5b673bdc9a224216f93a29ffab0997f062cb70e762f0d145189d1e890d819d45",
+      "tag": "🇺🇸 United States · 0J5T",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 207,
+      "error": null
+    },
+    {
+      "id": "d000bc3aad7b63825ad1930ce0910ca28aabf47b959a7291ef132f1d20a39ed4",
+      "tag": "🇫🇷 France · R53A",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 378,
+      "error": null
+    },
+    {
+      "id": "af56e58bc3c7bd8dd12a21ff72e54bee45f17b7ba14390123520c7a7f635266b",
+      "tag": "🇳🇱 Netherlands · K0N5",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 375,
+      "error": null
+    },
+    {
+      "id": "cdee333ce4a868db0ddffabf49b6c4d4e7e9d8ba6fdc106920d3bc3d2fc11711",
+      "tag": "🇨🇦 Canada · DTX8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 102,
+      "error": null
+    },
+    {
+      "id": "afe3f085bd55ef025002dad9b2fc5df6a2c5805c34f8d94a68d26da722fbd373",
+      "tag": "🇨🇭 Switzerland · 1QG1",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 444,
+      "error": null
+    },
+    {
+      "id": "fe1f1def588ac6d428b2969e21408e02323f19644b76999f224df6a221802140",
+      "tag": "🇦🇹 Austria · 4QNC",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 367,
+      "error": null
+    },
+    {
+      "id": "f3f4836dc1acb283a57499ade898f66577a10eb15b5e568bae7ba6d3f3515083",
+      "tag": "🇺🇸 United States · C8SK",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 103,
+      "error": null
+    },
+    {
+      "id": "e387d3e5384fafd34478a8d747eaa47400dd0ecfc95dbe4b521005812883dd8a",
+      "tag": "🇺🇸 United States · C1MVC",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 275,
+      "error": null
+    },
+    {
+      "id": "3d8f0e3da24041f956001ae7eb97af677d7f3be6625aa55e23745345d19ac09d",
+      "tag": "🇨🇦 Canada · TEQB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 101,
+      "error": null
+    },
+    {
+      "id": "9b28a2ac7e79dde22b3390d4ab6a009efeb69296549142406e1a2fc3023c1da6",
+      "tag": "🇳🇱 Netherlands · 50MF",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 327,
+      "error": null
+    },
+    {
+      "id": "ea152301c786f906c9d00a450e5814d7f0a390bd66263d8b3ac5191cca3f13af",
+      "tag": "🇮🇹 Italy · BBFW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 334,
+      "error": null
+    },
+    {
+      "id": "46a448a20045b3ddf6862d5d9e7859d71c522267c994670cb38123ebd0cffdb9",
+      "tag": "🇳🇱 Netherlands · QN1V",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 369,
+      "error": null
+    },
+    {
+      "id": "055e530e8d1db9871aad1fe5068333f785e4b468e55c98749bd0943926a5da32",
+      "tag": "🇫🇷 France · Q5CJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 298,
+      "error": null
+    },
+    {
+      "id": "c94a22f650193b5a9790eeeba53b693264b67e61df82123120da291a99268c43",
+      "tag": "🇮🇹 Italy · N2N4",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "19340e34811cad2a7bed70f0ecf476ca7f43b95c0ecacfe3c058638742fa69cb",
+      "tag": "🇫🇷 France · F8X9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 377,
+      "error": null
+    },
+    {
+      "id": "42adf1bfe897389ba8c5a75ae967f083057219c87b6a5710aed4c0109b741dfc",
+      "tag": "🇫🇷 France · 8F18",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 382,
+      "error": null
+    },
+    {
+      "id": "f57b532550fbee4faecae1cb86d7ebd9c1c292b58f7e255721c73e9c0ac5251f",
+      "tag": "🇺🇸 United States · DBHS",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 49,
+      "error": null
+    },
+    {
+      "id": "8e90bfcbca88e74c5b5b85c49a7eb0790b3d7f085299aa586683254fb8ff8d11",
+      "tag": "🇺🇸 United States · EQGG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 114,
+      "error": null
+    },
+    {
+      "id": "29455a17d83f2fad1cced9feb57952f4615edf60b4de74d81b2f2e4f2496b150",
+      "tag": "🇺🇸 United States · V25E",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 526,
+      "error": null
+    },
+    {
+      "id": "b98710f16d5af97598fef476e77149ded929147b4fe8c2f6c0a280733b67b6b8",
+      "tag": "🇺🇸 United States · 9JEB",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 30,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "4bd4563af9c1fd27f357b1a8588600c3f394b54fd4620207b1548ce2588f6548",
+      "tag": "🇺🇸 United States · 52BG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 243,
+      "error": null
+    },
+    {
+      "id": "2690099716a19c4887e94c2c955d6b2534dae0c7cc90244418f5adc49a995cd0",
+      "tag": "🇫🇷 France · R8D8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 384,
+      "error": null
+    },
+    {
+      "id": "f3677c115ab3abb207f2cc4ad6469bb891a8e6750b347f01276adc93d8fa60e8",
+      "tag": "🇺🇸 United States · Y03YM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 126,
+      "error": null
+    },
+    {
+      "id": "12bca40c570a9159f0fcc4947023d2773c9824c62f7f35cdf79ffe28383def21",
+      "tag": "🇺🇸 United States · Y84W",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 113,
+      "error": null
+    },
+    {
+      "id": "6a9674f8c1cb9a2466490c433b396698ce7b9adf01bab32b8cd93df8df4d65d8",
+      "tag": "🇬🇧 United Kingdom · 6M7H",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 357,
+      "error": null
+    },
+    {
+      "id": "4eef263b43c5126c5828ed30812415709c444a054f91e47dffc27a2601b29195",
+      "tag": "🇺🇸 United States · HR1Z",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 33,
+      "error": null
+    },
+    {
+      "id": "be2bef8c701c31f172419cc622935f86b840a45155a4fd128e5e71eec81c926e",
+      "tag": "🇺🇸 United States · 9CZT",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 112,
+      "error": null
+    },
+    {
+      "id": "353c03fce77d5f388bcef9db1f23f63bddbf7f0326bde104cd7ca075158f7a54",
+      "tag": "🇺🇸 United States · JRTR",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 88,
+      "error": null
+    },
+    {
+      "id": "0a3299cfbf0b2b8f4658377c86348f9e11d60dbfceb24126cce963603392650d",
+      "tag": "🇺🇸 United States · W2BG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 223,
+      "error": null
+    },
+    {
+      "id": "f760b0b339181cb80155115bda9ba54d27ee32d06e122c5792003edb1e091821",
+      "tag": "🇨🇦 Canada · M100",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 1532,
+      "error": null
+    },
+    {
+      "id": "de47667438219df577c695cf2353cf6a28709703b39eeb2a898b36e7eb9160c8",
+      "tag": "🇺🇸 United States · 3KFP",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 213,
+      "error": null
+    },
+    {
+      "id": "230402f552fbc71167c60dc61c80c4d0375f9eb7e8fcfbbede621a35f7e84c5e",
+      "tag": "🇨🇦 Canada · 0WRY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 95,
+      "error": null
+    },
+    {
+      "id": "2bc0e0e3ad79679e12982ece65ec8ebfce0116fc7aba445ae73dcc3401a7372f",
+      "tag": "🇺🇸 United States · AG0V",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 19,
+      "error": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading\n"
+    },
+    {
+      "id": "c4d4d0a48218b7c799ee88b29b75202b954f4a2848a2a857c865baf739e5e9d7",
+      "tag": "🇺🇸 United States · ANS3",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 30,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "3b9f6beef762a138cafcf8173d10936065c5956df1c1bf298b4b7de28d997413",
+      "tag": "🇨🇦 Canada · DRDJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 93,
+      "error": null
+    },
+    {
+      "id": "c8d7e32d650b5f37d38a1c04dd01863b43e40842c40e650fe4569ddeeb789197",
+      "tag": "🇧🇬 Bulgaria · 6FH0",
+      "type": "vless",
+      "success": false,
+      "latency_ms": 5009,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "d5c11afdbb3932dc9cb357820567a9cc5b9cd55e53a335346d2c19e0c9e9d633",
+      "tag": "🇳🇱 Netherlands · SDM8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 375,
+      "error": null
+    },
+    {
+      "id": "68637fb9da84e37fd6a9156a67cce8a07d1847b5c8765cd9749ee3c471f5b699",
+      "tag": "🇨🇦 Canada · 9701",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 64,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "a457fae19d9aeb99787fa1fc905c46768668fe1eb41ef639a5f55963ffdbd218",
+      "tag": "🇩🇪 Germany · ZS7N",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 443,
+      "error": null
+    },
+    {
+      "id": "60726811f7d3247476592b4a6da283eb88e5fbba018da71033029f9edddfb652",
+      "tag": "🇨🇦 Canada · Q631",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 103,
+      "error": null
+    },
+    {
+      "id": "031a466bdc1cc668cd35373a5924f7cd5497f5415bbdf72b8fd273fca4c47600",
+      "tag": "🇺🇸 United States · KAX6",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 54,
+      "error": null
+    },
+    {
+      "id": "f2eed81d290bd3a7c35d158b0fb4080518b20ad3ddae5e7486ce37e8ac681460",
+      "tag": "🇫🇷 France · 2DF7",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 289,
+      "error": null
+    },
+    {
+      "id": "4955031c106f0f31bb649434f1dc73f046e9d6ec1df5d7399fa9ffb2d135c8b1",
+      "tag": "🇺🇸 United States · MT91",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 223,
+      "error": null
+    },
+    {
+      "id": "b0bf0b840d0ca1da15331372ea92465fcbd9e7192c8effbc27d4fa685acf6fe5",
+      "tag": "🇳🇱 Netherlands · KZ2Q",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 326,
+      "error": null
+    },
+    {
+      "id": "0743ab83c42bdee01b058a17a26aac6c2ef4d9d9a74ba7ace00ae72140343699",
+      "tag": "🇩🇪 Germany · B3TK",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 395,
+      "error": null
+    },
+    {
+      "id": "5c4bc569dc9b92ae18aad06506e201ac005b284bb914ff6468246fde3f0fd89a",
+      "tag": "🇬🇧 United Kingdom · 6V84",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 264,
+      "error": null
+    },
+    {
+      "id": "492b3d196b286231860fbee1e28c7a7e5f2c6e49e45e600226da39a90a9567bd",
+      "tag": "🇨🇭 Switzerland · HD7Y",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 474,
+      "error": null
+    },
+    {
+      "id": "48ea320e34ed032fdd69a671c65dde18b09c9543172fbce7f0032c08002761e6",
+      "tag": "🇮🇹 Italy · MDCH",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "0305cce03badd5419bbd2cb6108eab086e3c4d253b8abaffb6bccb0d6a782a1c",
+      "tag": "🇨🇦 Canada · S8WK",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 56,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "9a3908854921f9e2acf9aed182fd1e8860543c6713343c037506ae576bb977b2",
+      "tag": "🇺🇸 United States · VPZG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 244,
+      "error": null
+    },
+    {
+      "id": "0fe59d664630ccd9eb7cd6963ff780a65bbce428722422627d8fc4f567430a76",
+      "tag": "🇺🇸 United States · ZT37",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "e4ba4e31c8310cff1fc709c0f274fe14750dab6207b9d1bc9200350d1ab4f369",
+      "tag": "🇦🇹 Austria · PVYM",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 365,
+      "error": null
+    },
+    {
+      "id": "0836cfb135eac9ccac2a93600882ca0d27614abe1397b9588277682a2f366734",
+      "tag": "🇫🇷 France · HW79",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 282,
+      "error": null
+    },
+    {
+      "id": "69bba4e01ab0b161bfbf785c68015dd7a0a47c247fe04ba6a5237f4c08e6217a",
+      "tag": "🇨🇦 Canada · K3F8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "c73d791551758706da10daec9309bee5d513f276b3eddf9c4fb610aea6c053c9",
+      "tag": "🇮🇹 Italy · 02RM",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "dd24666d12eca7d3a544d9dd87c84c57a931763a929ee48c34ae7db8e54e76a7",
+      "tag": "🇦🇹 Austria · GVMQ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 367,
+      "error": null
+    },
+    {
+      "id": "bb6cab79233e9e29fed42b5dac31f57b950df648df16788dbdf1f82035fd9726",
+      "tag": "🇬🇧 United Kingdom · KJ19",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 266,
+      "error": null
+    },
+    {
+      "id": "4124f2860efa19769639c964c782a2e62743bd5907fd5388e31f30c3c86eb9b4",
+      "tag": "🇫🇷 France · AJ7T",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 399,
+      "error": null
+    },
+    {
+      "id": "e81ea464c1fab82f03603b79d094646b549924599fe390845b1715d31d296ae3",
+      "tag": "🇨🇭 Switzerland · RZDW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 327,
+      "error": null
+    },
+    {
+      "id": "0717bc52456a547ac652e9cd2d564d4b782427877590d7517d4665f2b408fd32",
+      "tag": "🇮🇹 Italy · 8ANF",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 326,
+      "error": null
+    },
+    {
+      "id": "7d0f86c435c39d1644b04b2a68e3de5447a5758bafdda18d5f5f58a947d71c7f",
+      "tag": "🇨🇦 Canada · D41F",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 336,
+      "error": null
+    },
+    {
+      "id": "5f158e4b857ca7605c1efba26be8517ab54789e04b804a25dd438504919ea0a3",
+      "tag": "🇫🇷 France · GWYB",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 293,
+      "error": null
+    },
+    {
+      "id": "1e8b492338addfafb2b14b6a44b01961d5ed3ecc2c9bb98214f39dabd133b537",
+      "tag": "🇨🇦 Canada · 04K2",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 101,
+      "error": null
+    },
+    {
+      "id": "332d958631b418925535ca14c77e8a2e269e6d170fb212e1d2b82c93d3ddef3b",
+      "tag": "🇺🇸 United States · SJ1Q",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 225,
+      "error": null
+    },
+    {
+      "id": "473598c1039bb0eb68ca82762b014329051115cceb99dca86b844f72cd0b0893",
+      "tag": "🇺🇸 United States · M26A",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 277,
+      "error": null
+    },
+    {
+      "id": "6f5f7ca0953e183cad8560f145c25362cbc209b91b676ed03fdb969aba83ffa5",
+      "tag": "🇨🇭 Switzerland · BN56",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 333,
+      "error": null
+    },
+    {
+      "id": "5ddceaa64a0c6bb431831ef061894bc9791679f4ad5accb7613d90940c20a3b6",
+      "tag": "🇺🇸 United States · 7T60",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 35,
+      "error": null
+    },
+    {
+      "id": "67e40871892d6ee4a5cceda8be0cb84e3ff80ceda1535d2a3fecd943881c26db",
+      "tag": "🇨🇦 Canada · Q8Q5",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 59,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "28fb2a61e8f21930d780995c43c61201008ceeff54e58171e7e566163d0bb7c7",
+      "tag": "🇺🇸 United States · Y2C6",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 156,
+      "error": null
+    },
+    {
+      "id": "a6cf24ba8602d8278bdadd69595c58d2b71e4f84fcd45f32fedc905b25576f9c",
+      "tag": "🇮🇹 Italy · GKJD",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "26523ddc472ab513b6941fed399bb282ee50c119f52d4e9648e63e93f3c5a0d5",
+      "tag": "🇺🇸 United States · WDDQ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 211,
+      "error": null
+    },
+    {
+      "id": "333215a1ed65c21a08825881f1f19a27fd75f8edc1463c1d8f381d694d233179",
+      "tag": "🇫🇷 France · 9MZY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 374,
+      "error": null
+    },
+    {
+      "id": "cf060a0434ed7c703c35bec6a2622999ddce66eadde2372f19f82000c9f2c2db",
+      "tag": "🇺🇸 United States · MWMTZ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 116,
+      "error": null
+    },
+    {
+      "id": "3b5e8a0bc2c1655891c1f5d9e48652d06dbe3ebec2d2d83668db32478b646c50",
+      "tag": "🇺🇸 United States · JQ2S",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 34,
+      "error": null
+    },
+    {
+      "id": "70eba5422e1838e21a9facb56ccb30631158bff987ff8391eb9a3bab6980ca03",
+      "tag": "🇳🇱 Netherlands · 1JX8",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 275,
+      "error": null
+    },
+    {
+      "id": "53cfb160d6f003d8c665ae73641d3661ec270780dad484e370279db1c4d06613",
+      "tag": "🇫🇷 France · 1RHR",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 289,
+      "error": null
+    },
+    {
+      "id": "474bd5708b06441b5c2e9fbfee41e292712514335663e711196c8486da50f5bb",
+      "tag": "🇬🇧 United Kingdom · 7JVE",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 265,
+      "error": null
+    },
+    {
+      "id": "8f4336da5032751156bc848e064e852359031806377219d6e1981115ceaa5106",
+      "tag": "🇳🇱 Netherlands · 9DFR",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 360,
+      "error": null
+    },
+    {
+      "id": "e6b3e668967626456b1619419400bf9450b7b326a9a0899334c5182d8d79752e",
+      "tag": "🇺🇸 United States · 7WJS",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 223,
+      "error": null
+    },
+    {
+      "id": "5f5b709184cb4af8bf6385f4abf72b1ff85056641d724ae42535e5ba13873348",
+      "tag": "🇦🇹 Austria · DEY3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 368,
+      "error": null
+    },
+    {
+      "id": "b23ad5bbc28675f8757fa343e0fd3b1a039cc41374b8bf850d1c7829913fe263",
+      "tag": "🇺🇸 United States · F91R",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 38,
+      "error": null
+    },
+    {
+      "id": "3ed8f4a6da747e45c83d63ba2bd2da9d696c0f5fd2be3dff9ac3b3b68eba9f58",
+      "tag": "🇬🇧 United Kingdom · DK8T",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 349,
+      "error": null
+    },
+    {
+      "id": "bab9ec97607ca5c0ee0f3fe60b32146b36b705d649f03e00b8e5febb8dd79848",
+      "tag": "🇮🇹 Italy · 266R",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 331,
+      "error": null
+    },
+    {
+      "id": "d32904182fa9e08d1a73f1c584c97c33904bdde354c0f494456e18ead6139a9c",
+      "tag": "🇦🇹 Austria · XRVB",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 369,
+      "error": null
+    },
+    {
+      "id": "7373cf134f18be476eec9c5db4e4c1da0e169d5192a031456cf08d149976b7f5",
+      "tag": "🇬🇧 United Kingdom · DFNX",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 272,
+      "error": null
+    },
+    {
+      "id": "4d257dc3d21e1d0cf8f1f2bc8a9fa1dee7b3bafe4758a6adc3307313b1822938",
+      "tag": "🇺🇸 United States · 2MSM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 41,
+      "error": null
+    },
+    {
+      "id": "ca644b85002744c89e010012968b6d7e547fd4e46844a29cc553ca0e4434d70f",
+      "tag": "🇳🇱 Netherlands · 9R2W",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 327,
+      "error": null
+    },
+    {
+      "id": "35a5c815f375fef75df5706dfb5ab65ed786e3223c5fb628f4564a3f2083dcd9",
+      "tag": "🇺🇸 United States · SZ6C",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 118,
+      "error": null
+    },
+    {
+      "id": "6e15ac4ccea29989711058a6ced54c028c32f3710b7a0a124b63897826f02f9d",
+      "tag": "🇮🇹 Italy · MW9H",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 337,
+      "error": null
+    },
+    {
+      "id": "c6f2e8da87b0f813dbe2b3fd49c0c165c3673fb9affbdd82b4ed4097824865b4",
+      "tag": "🇺🇸 United States · Q368",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 99,
+      "error": null
+    },
+    {
+      "id": "ad4c85a1e85ac145a65462e3e813565b9c3fcc6a852f35ea4d8d6b12b65bb1f1",
+      "tag": "🇨🇦 Canada · ASVD",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 59,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "95db4b273e9346842d8df7b4b6b093dd20ebf22d0a38a3b0fd369614f34b02d4",
+      "tag": "🇺🇸 United States · 7FMJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 102,
+      "error": null
+    },
+    {
+      "id": "57ab9499d7f8a4a66300ac8df37b7eb2e51c6793a3942645818ccb1c90e615a3",
+      "tag": "🇫🇷 France · HRAP",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 290,
+      "error": null
+    },
+    {
+      "id": "0233d55d18589ade9f9147d442e7eb35cb7c51c77b81c9f80c72e5753d93b1e9",
+      "tag": "🇨🇦 Canada · 64YN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 4969,
+      "error": null
+    },
+    {
+      "id": "614f706db66e8c21a4d61a79e156ed3546ff7b59d3e49a0ccc53ac14268aa859",
+      "tag": "🇺🇸 United States · VV97",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 206,
+      "error": null
+    },
+    {
+      "id": "11785793431e1ab692135740221d04bf3180871e3bf9075d6d60a1955678cc81",
+      "tag": "🇬🇧 United Kingdom · ERTZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 255,
+      "error": null
+    },
+    {
+      "id": "684615a694cafed998e4fffa51a6b3f3d2e4209a5fd15e54e5c35e2530a7ee09",
+      "tag": "🇺🇸 United States · 5QM6",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 210,
+      "error": null
+    },
+    {
+      "id": "11717dca1ae8ae4f0edd599d61f0a481bc1cead39ab5ef71f702e676a7a9b854",
+      "tag": "🇳🇱 Netherlands · EHP9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 5366,
+      "error": null
+    },
+    {
+      "id": "48f6d2349142b1dc315eed0cd792c2d9c8893e292224a732fbd7c8658c99f474",
+      "tag": "🇫🇷 France · YKW3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 292,
+      "error": null
+    },
+    {
+      "id": "33dcdc7c97d4337e779189645c2a7625370ec000051f2cbb3f70602bc73d494d",
+      "tag": "🇩🇪 Germany · AFAA",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 394,
+      "error": null
+    },
+    {
+      "id": "cc507c0ae3d2184252d3ecbb667bd62180df13a3a44d56c020d2d7a4977e3bac",
+      "tag": "🇺🇸 United States · PWZ9",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 37,
+      "error": null
+    },
+    {
+      "id": "408fc462f238761b2959e3c9367e86b9f5f3c57d974e7dcfba8d1deb195e3002",
+      "tag": "🇺🇸 United States · PP4R",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 197,
+      "error": null
+    },
+    {
+      "id": "ffbde9aee6875e1108add5f80c0bd0dbbc6ec73a5f5d4b5258b3899ea399a4be",
+      "tag": "🇺🇸 United States · 7JW3",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 137,
+      "error": null
+    },
+    {
+      "id": "5acbb6e520acb9ebd3c3c6fd7a516b3198a07c6ec51ea5ab8c812259085302d2",
+      "tag": "🇺🇸 United States · 2K0W",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 36,
+      "error": null
+    },
+    {
+      "id": "3893a51439c29e8f07d3c80002ccf8c493b69f9ba8339ec140655352da7814b2",
+      "tag": "🇺🇸 United States · JPPN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 126,
+      "error": null
+    },
+    {
+      "id": "ee6f65da838aad91e956bbae801ad11d182afecf65e78fff8e32f19cd7f98173",
+      "tag": "🇨🇦 Canada · 3KTH",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 146,
+      "error": null
+    },
+    {
+      "id": "b775a26b608fdc4924ce20aa93581dc7e357161320f5fc83acf072c88d1057b4",
+      "tag": "🇬🇧 United Kingdom · 252S",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 259,
+      "error": null
+    },
+    {
+      "id": "fbee3a095aac97a9eef73050d6c543abb5f319a111df7e57789f231b5d26e9d1",
+      "tag": "🇬🇧 United Kingdom · S7GK",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 270,
+      "error": null
+    },
+    {
+      "id": "70be0491cf5382688472d248e92b2909b17b5d1601165319199c90bc24af4224",
+      "tag": "🇨🇭 Switzerland · FW99",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "8ac9390a1a494a1009ae51932edd63467ea9cf6cffe8db98355e3e5186225a56",
+      "tag": "🇬🇧 United Kingdom · 54HF",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 341,
+      "error": null
+    },
+    {
+      "id": "47972cbe23ec90fad06ae69f75178cc7ebb6115cb21fc2a4279982d83ce544a7",
+      "tag": "🇮🇹 Italy · CR3B",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 335,
+      "error": null
+    },
+    {
+      "id": "7096d67565cd2e5c893bdb956b266519d490fdf5fc90e74104c5695f48561b25",
+      "tag": "🇫🇷 France · ZXYN",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 292,
+      "error": null
+    },
+    {
+      "id": "b1c6372a4eeea3f1e5144310594800be140d120cddc5b1cfcdf8255fc7a69ba5",
+      "tag": "🇮🇹 Italy · 1DNE",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "ab0f14e270c0235532a1389569f617630a085569c303f683f18ac2c72f9d5bcc",
+      "tag": "🇫🇷 France · FKBG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 299,
+      "error": null
+    },
+    {
+      "id": "34167bf446859f83d98d8786106b952c6d7c576643b509f72bb271b58bcfaa53",
+      "tag": "🇦🇹 Austria · 1VQB",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 335,
+      "error": null
+    },
+    {
+      "id": "f1286bc7aeb66c9557a3abeab555d2f4be376a5c1a11434bfcd196fc64fc475b",
+      "tag": "🇺🇸 United States · GT11N",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 279,
+      "error": null
+    },
+    {
+      "id": "a08b5277ae91681109551c6fd2b84109793e1c355d63b0ffd1442a0fbd3d1888",
+      "tag": "🇨🇦 Canada · XZF9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 99,
+      "error": null
+    },
+    {
+      "id": "8f2db0dd51541bb88fa7d6a52b58b1ab95f51a4747720fc93863ad9375c34d0d",
+      "tag": "🇫🇷 France · 24W1",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 388,
+      "error": null
+    },
+    {
+      "id": "0604d6f870db449a8d0d0e9a657116f39d8df682d44a1f467f95e8f6ed1376a7",
+      "tag": "🇺🇸 United States · 0Y10",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 95,
+      "error": null
+    },
+    {
+      "id": "be21bf7423969e58400c0710394f165ad29418ad65716c9f6e0bf630299405c1",
+      "tag": "🇨🇦 Canada · JACT",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "86a476fc3774c78a4bf64cf85cfe9858fb9d0656b12cf214af928cc146a00ba3",
+      "tag": "🇺🇸 United States · KNYM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 606,
+      "error": null
+    },
+    {
+      "id": "2ada7ade203bd7fa21fff2959113434268811494fe2499c6af14c280a3b26b2a",
+      "tag": "🇺🇸 United States · TY51",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 154,
+      "error": null
+    },
+    {
+      "id": "92b5fe660bcc92ff482449a01158f8f60a9a827d84f4286cc74b3153425fd318",
+      "tag": "🇺🇸 United States · TJTE",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 100,
+      "error": null
+    },
+    {
+      "id": "a2a7c59dae38228b3b4e4a51cc0a68ecfd0262bbdbc7f6964a4b4e3eaaace738",
+      "tag": "🇳🇱 Netherlands · MZ6P",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 276,
+      "error": null
+    },
+    {
+      "id": "cd22dbc85c345028fdd30ee88b256a11fa6fbdc597ebf84ca2604a38f27e0995",
+      "tag": "🇫🇷 France · F9K4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 391,
+      "error": null
+    },
+    {
+      "id": "6bffb762270857e3dac5a07410064ed89cb8dd34d848e9d49eb573ae19d57fe3",
+      "tag": "🇳🇱 Netherlands · RZYG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 316,
+      "error": null
+    },
+    {
+      "id": "6436ca309aabf39d2ed95a2a42074fb9b9973531c8abd7164167f23343ce4492",
+      "tag": "🇩🇪 Germany · 3YG8",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 396,
+      "error": null
+    },
+    {
+      "id": "e11c5609a2353042d459476fdd5ad271ce7ec0e0361c24d36d8197d1c97bf865",
+      "tag": "🇺🇸 United States · ACM9",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 93,
+      "error": null
+    },
+    {
+      "id": "a2e34fb873cfb2bf61a5ab1f2cb85e6d9ffb2b6a877d1df2940b0c40a30bd498",
+      "tag": "🇮🇹 Italy · E8PW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "8331a70a5f9f51d696b73ecbe03bde279e8935a9d2be4b84e310b4c27a299684",
+      "tag": "🇺🇸 United States · 0VS3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 145,
+      "error": null
+    },
+    {
+      "id": "85d8f04b97d5587ed64e97079d2e955915adb82200a7cab5264af83766e2774f",
+      "tag": "🇺🇸 United States · C7TT",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 36,
+      "error": null
+    },
+    {
+      "id": "5293558930525d70b68181e0322a818cec580bf398a32d836960caa5a932a2ed",
+      "tag": "🇳🇱 Netherlands · XM2B",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 309,
+      "error": null
+    },
+    {
+      "id": "e3215b93eb46a30d67060eda9fcd86b493b82bb48ff427fd5c6f626985d70593",
+      "tag": "🇩🇪 Germany · ZXZS",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 303,
+      "error": null
+    },
+    {
+      "id": "8c2426092a3624f62b39996440e6ffa722d4c637f61f38116d8a6d2b28b952aa",
+      "tag": "🇺🇸 United States · FN6X",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 111,
+      "error": null
+    },
+    {
+      "id": "889ba0165292ada99cef3f8023f6f039e2effd431fe33a556284eb73423e25fb",
+      "tag": "🇺🇸 United States · 0D1A",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 123,
+      "error": null
+    },
+    {
+      "id": "8ae0311391f534c0affdbea5618e831b5b5168f6787402503ab8327a43eb1461",
+      "tag": "🇫🇷 France · K2CN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 392,
+      "error": null
+    },
+    {
+      "id": "70ee12f2834c90fc3805ec377a7f2b87887bd14831c003237d2a45213e58e660",
+      "tag": "🇫🇷 France · N9H0",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 389,
+      "error": null
+    },
+    {
+      "id": "3f4d4ff3439b0fac99fa8afe46fb05f679fb4eb7d090f16604dcb703ef18fdd0",
+      "tag": "🇨🇦 Canada · FC57",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "4f30411ac76c4fd633b016a27849a8690e09988d027736b82e6235b541d6b8fa",
+      "tag": "🇬🇧 United Kingdom · YM2V",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 257,
+      "error": null
+    },
+    {
+      "id": "3867666e1d7f9a58184a5232e9e2e7a767446b8c853a8243ee1de4a0e7eb396e",
+      "tag": "🇨🇦 Canada · F96M",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 61,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "b05fffc482d5e25da2aa6c1fb0d92003508d9f83dea8721ca5900c7d91755cfa",
+      "tag": "🇨🇦 Canada · 3WGH",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 106,
+      "error": null
+    },
+    {
+      "id": "2715158e413974d08e4fafce375501bc5ef18c2e04b25f38210ba08d8dfe5e85",
+      "tag": "🇨🇦 Canada · NZ4X",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "86d51658aee4e2763cc90aa21e218ca7bb61a88a579d435076d251d9ed35c7ed",
+      "tag": "🇫🇷 France · CSYY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 384,
+      "error": null
+    },
+    {
+      "id": "2ac98485843dfbd256203c51ed4c2a68602741103354d672ae9f1e793e6a5e5a",
+      "tag": "🇺🇸 United States · 92J5",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 109,
+      "error": null
+    },
+    {
+      "id": "54fd59a2e394af2b6637c75bb02c728aca85d28396068be69b0e79d772232f35",
+      "tag": "🇺🇸 United States · DNRJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 205,
+      "error": null
+    },
+    {
+      "id": "309a64a80ae258eb248c87c5a84a1e709df35a24ebceb225b4fa8f01964a991c",
+      "tag": "🇫🇷 France · FQNJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 297,
+      "error": null
+    },
+    {
+      "id": "34d752a4e464107171600294b15f8d72630ffe5804ff27ca5ca237ef22a4a286",
+      "tag": "🇮🇹 Italy · 50YC",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "c5b7290c627258ac8e514e60bf94ca0d36cafbd7b35981c30bc6e5d6747b464f",
+      "tag": "🇫🇷 France · PTWN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 387,
+      "error": null
+    },
+    {
+      "id": "ffdb83d4bde013fdf439a46f59392c57009986e7b4a1c35bdfa04a0a73f9f56f",
+      "tag": "🇮🇹 Italy · 5JZB",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 328,
+      "error": null
+    },
+    {
+      "id": "a03ecb58eee892bf01614f2bb918a66f6c2a19e6c4fecd89e5930bbb076e1c62",
+      "tag": "🇺🇸 United States · PNMA",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 47,
+      "error": null
+    },
+    {
+      "id": "f25db122650cbbaa608d792194b00ed8bc062ab882b2a31a160fd9600356acb4",
+      "tag": "🇬🇧 United Kingdom · D6ZR",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 265,
+      "error": null
+    },
+    {
+      "id": "0a5432be9bb3fe065f0e28075cd3f820906db3830cab84aebfd74362d74ceea6",
+      "tag": "🇦🇹 Austria · TJS8",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 368,
+      "error": null
+    },
+    {
+      "id": "0f6e724cc11ccd5c851e9db827e7e0d1ab3286d8e0a53cd40efbc2a13ac4acf0",
+      "tag": "🇨🇦 Canada · 3VXJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 104,
+      "error": null
+    },
+    {
+      "id": "215fd0a6831df9e60b9e0fab3b487f0b4bac749f50ce9836a476578640e1183f",
+      "tag": "🇺🇸 United States · JWVW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 156,
+      "error": null
+    },
+    {
+      "id": "27f9b3c2e3abde6743a4cd3a06c79d7acfe9b6c282a22750a80b1004c6be91cd",
+      "tag": "🇨🇦 Canada · NXKE",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 107,
+      "error": null
+    },
+    {
+      "id": "5aab9af60934fbb2d5f0d6713c2607900ffd38bfe3eb2d16f9a721864a0b95a4",
+      "tag": "🇩🇪 Germany · EPMP",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 294,
+      "error": null
+    },
+    {
+      "id": "220891397febac93eea774508a172bb1e5418c9c1ad1b9f5cb3b00b03299d693",
+      "tag": "🇮🇹 Italy · PEQ1",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "4e491c7860d05b05d3128accfe0830c119971a4fdd4f816c8b0cbf3b48f2fb76",
+      "tag": "🇳🇱 Netherlands · WR82",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 319,
+      "error": null
+    },
+    {
+      "id": "4a4a3dc668c46527b5ab8c58416b82c427f150ceebee096bc50d66a8abd8824d",
+      "tag": "🇨🇭 Switzerland · MK7E",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 458,
+      "error": null
+    },
+    {
+      "id": "0d7d75be8788af1b238cfa0c8721d28851047aa0807b13eca2e13c76569b5a0a",
+      "tag": "🇮🇹 Italy · 9XRT",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 335,
+      "error": null
+    },
+    {
+      "id": "0937a2038b7ffbdf449b590380ea58853e8b8fd9b27f4e16caa9a9b3a2b9b35c",
+      "tag": "🇨🇦 Canada · WC8N",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "1949795467d59e22587d4933e7c840d1f90a03ec842d3f28ba082a609946d150",
+      "tag": "🇺🇸 United States · 9A8T",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 116,
+      "error": null
+    },
+    {
+      "id": "e447134d0f0bf90044b73b5b5a096663aeba037e88f7f8f7e069885b3538948b",
+      "tag": "🇳🇱 Netherlands · WYME",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 371,
+      "error": null
+    },
+    {
+      "id": "58709bb289b40c0514880b950fc3a6ccd3b1d32d7d0f36ae3dead8e63a14e3c8",
+      "tag": "🇳🇱 Netherlands · GFVZ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 309,
+      "error": null
+    },
+    {
+      "id": "530a863536238ca828fc5b3eab7c68726da0c61ff2ac15c0889c4cf616523b74",
+      "tag": "🇨🇦 Canada · N4R6",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 106,
+      "error": null
+    },
+    {
+      "id": "9fa89248702d17639cc98578e23ea66bf4a7bb264e49a6e9b3a7ca92f2d46fb6",
+      "tag": "🇺🇸 United States · HGG0",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 118,
+      "error": null
+    },
+    {
+      "id": "824ead349d0195cf263080d78076380467558d92e142a2c1054b21bbcf4dee97",
+      "tag": "🇺🇸 United States · KY0S",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "ff6d3930562b156eeadfab2ed9df04cd6e97f59d7cabdebe7ed126e1bea8b69d",
+      "tag": "🇳🇱 Netherlands · HJY0",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 321,
+      "error": null
+    },
+    {
+      "id": "383c1a579b9bd22c8a985a44bbec260941a7325ff6d4d2b4248be78f7835544c",
+      "tag": "🇳🇱 Netherlands · S738",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 318,
+      "error": null
+    },
+    {
+      "id": "106441b76c61d84a27e940e4fc337fbe3719ca9e6e02f19392896c2fb8e5b2e1",
+      "tag": "🇫🇷 France · GG4X",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 387,
+      "error": null
+    },
+    {
+      "id": "673e45347306646e22c6a4be783be44d27984b3464d2b1587f9ba1865a803428",
+      "tag": "🇺🇸 United States · RZQ3",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 49,
+      "error": null
+    },
+    {
+      "id": "c507a9f2d02c6d717f14cba9695406ba3bb1b76af78f4bd3ff5b1050ad2b1dc5",
+      "tag": "🇬🇧 United Kingdom · 4J63",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 348,
+      "error": null
+    },
+    {
+      "id": "fd9356eaa973cff171626e6daaf0e0dd3f4c1e6695ac872f90307f935deff0ba",
+      "tag": "🇫🇷 France · BA3Z",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 289,
+      "error": null
+    },
+    {
+      "id": "61ac887cdb0012270029677cfcc07b3b11af9bfde0972f11fd95f45ff1af9405",
+      "tag": "🇬🇧 United Kingdom · 96F0",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 256,
+      "error": null
+    },
+    {
+      "id": "d6964a6e6fcc946827675761c51f9a3bfae26321f896db0adb4a97e6430334fd",
+      "tag": "🇺🇸 United States · X77H",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 196,
+      "error": null
+    },
+    {
+      "id": "1aed75cb9af355c13be8d79370e8047d446d66f45506e307b11d38ea9838bc96",
+      "tag": "🇨🇦 Canada · HTH4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "3864a0d5ce13f7d488b5ee77325cfa4ca82d75f0ad9cc568cf670d066ea6adc6",
+      "tag": "🇨🇦 Canada · 9GXP",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 99,
+      "error": null
+    },
+    {
+      "id": "65c311584335aa49efbf96b3491b38c80120ba29502141752fbcfd93b043adc1",
+      "tag": "🇺🇸 United States · 4GS6",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 191,
+      "error": null
+    },
+    {
+      "id": "2f897d6a9c7e73ecc8da3673f061c2e3b3e20a99fb21dfe4c8e17baa715c34a5",
+      "tag": "🇺🇸 United States · GQQ2",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 89,
+      "error": null
+    },
+    {
+      "id": "13aa81bfc7ec8dc0ac085b5c76b38b49615dcc289c230e0f6ea6801cd1876190",
+      "tag": "🇺🇸 United States · AQXS",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 2707,
+      "error": null
+    },
+    {
+      "id": "3f95bffff16573735fe9c2061a3eb84de8e9fc1f6f993f5e9302c00c0661e422",
+      "tag": "🇫🇷 France · 2ABM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 390,
+      "error": null
+    },
+    {
+      "id": "42981d3489701f9c98b173a5265beb8c1a12416747c71c4c93cb9fa8e42dcd43",
+      "tag": "🇮🇹 Italy · KCW9",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 334,
+      "error": null
+    },
+    {
+      "id": "f84ac5519d39b5efda055778c95fa7138dd9b6d83c68f3a88ed51e8a2ecf9902",
+      "tag": "🇺🇸 United States · 9B4B",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 46,
+      "error": null
+    },
+    {
+      "id": "343664e59b5073cf61c4d109bf3746534ed4c82e8800603b52d674cda7958f4f",
+      "tag": "🇺🇸 United States · KJSX",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 106,
+      "error": null
+    },
+    {
+      "id": "6279ddebd0ed02a367d3c700ff1fd76021f7a0bd53931030d79778cc6e0335a2",
+      "tag": "🇳🇱 Netherlands · XW5K",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 316,
+      "error": null
+    },
+    {
+      "id": "f9de1021a538259a8a5fe65095f6885b351cba90bf2945aa1a4c447b2900ca5b",
+      "tag": "🇺🇸 United States · 2WV7",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 371,
+      "error": null
+    },
+    {
+      "id": "a26c3d5c7f58f9985b676cf26285414a5eb192f4f598ac1dd694bae0bbf29b60",
+      "tag": "🇳🇱 Netherlands · QMFX",
+      "type": "vless",
+      "success": false,
+      "latency_ms": 184,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "fabc29aefa972437a0a2e0080a69b1c7d6ed261c8f90cb955f586b5db32d7c25",
+      "tag": "🇺🇸 United States · F98F",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 46,
+      "error": null
+    },
+    {
+      "id": "7a6d7578245719f28bcb4d6f24d694dd487b564bc1ae1bee56c527479722a1df",
+      "tag": "🇫🇷 France · YWDM",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 292,
+      "error": null
+    },
+    {
+      "id": "a212bc7aad6ee26e70ff891651fc31233c9cacad82e7963683519c703cb6f320",
+      "tag": "🇨🇦 Canada · 4SAY",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 92,
+      "error": null
+    },
+    {
+      "id": "3424faec52ae2f39d8425eec225faa9570e296f3effd9b8e891836e7bdf2e11e",
+      "tag": "🇺🇸 United States · VV37",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 78,
+      "error": null
+    },
+    {
+      "id": "20b08a2775ca0394b72e4f7182da90531573d51af9ccec05aea485bfffc9c7bc",
+      "tag": "🇫🇷 France · SK1V",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 303,
+      "error": null
+    },
+    {
+      "id": "f057d46179ff3ae48abee09d9b68cbaf67923f65e5261c1aed5cb83510026ae9",
+      "tag": "🇺🇸 United States · JNZS",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 96,
+      "error": null
+    },
+    {
+      "id": "0937dd8ac24b8cc27950a34e72b98ab154ed1130adae2ec099eb69f8eea86843",
+      "tag": "🇨🇦 Canada · Y0W6",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "7fa3c3b3061a5121c6ac93e4fc6630eed228d120702c45174aa7c772b3ced7fb",
+      "tag": "🇮🇹 Italy · 780G",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "f9e1f493bb3ba15b0487e8034870baf374f1a024a5ca4359c41238ad57c8620a",
+      "tag": "🇸🇬 Singapore · W1J3",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 460,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "7ab51d8849a28c21c7708f1593a8941e9160fc2316ffc0e9a34df7828eaba26e",
+      "tag": "🇺🇸 United States · 6ENB",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 49,
+      "error": null
+    },
+    {
+      "id": "7fda8d831f0d1657317fa4a73298de76742e17920a769586eccb25675826ed41",
+      "tag": "🇨🇭 Switzerland · NABQ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 440,
+      "error": null
+    },
+    {
+      "id": "ffc885ea9d9cd305bdcdacb03e3972cccf048962a055742788f8e814fec21fdc",
+      "tag": "🇺🇸 United States · ZAS0",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 325,
+      "error": null
+    },
+    {
+      "id": "d34ac681559b0a560f09f3d9165f7a4d08d3eb6d3c312b596639354e0a828ce2",
+      "tag": "🇺🇸 United States · N380",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 106,
+      "error": null
+    },
+    {
+      "id": "d5c9fb23601f768e5e04e07445e2b3605814e7ccfbc1d1556df02bd4054696da",
+      "tag": "🇫🇷 France · 1QKM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 386,
+      "error": null
+    },
+    {
+      "id": "c9913f1eb26ec29cb0e318a42b8515c17a2f4ff4008881ad2159236c57628aa5",
+      "tag": "🇨🇦 Canada · CQ6D",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 94,
+      "error": null
+    },
+    {
+      "id": "77c8b9991089d94e1f95ab5fdf24921cd9e53e05c34bf94121096f03b160e0fb",
+      "tag": "🇺🇸 United States · EFZJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 156,
+      "error": null
+    },
+    {
+      "id": "5040bad0c075845bbb4687fc5a02e557dc7013a4992dff4d0b740a10933f83a3",
+      "tag": "🇺🇸 United States · VT46",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 44,
+      "error": null
+    },
+    {
+      "id": "24d786ec4a02688f34696b757b7affbf58c3837eabd008b683b747222ed01b09",
+      "tag": "🇺🇸 United States · TJ46",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 125,
+      "error": null
+    },
+    {
+      "id": "1bd7a6da8810f79c62e60b75791bd34309fd5d0489fc911db7f052e1e20f320a",
+      "tag": "🇺🇸 United States · 0T05",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 128,
+      "error": null
+    },
+    {
+      "id": "ad7fe4980913fde446265a7a2bf0d3ee79c5e64daae5d6646a1fd0d311e28b9e",
+      "tag": "🇺🇸 United States · P52A",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 32,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "6a6105da2fa972a58fe0168d5361edfacbdc95f08fd6be13b28a023081b9578e",
+      "tag": "🇨🇦 Canada · N455",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) TLS connect error: error:0A000126:SSL routines::unexpected eof while reading\n"
+    },
+    {
+      "id": "86b216dcb5f4ba9ddc94cfd7929484f758da4a08a512552f2d3b107153d759d9",
+      "tag": "🇫🇷 France · BRXP",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 391,
+      "error": null
+    },
+    {
+      "id": "95a39c7128a43c2219c5dea545edda501550245918528e0e53f149e19f506042",
+      "tag": "🇬🇧 United Kingdom · NVYE",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 265,
+      "error": null
+    },
+    {
+      "id": "ded1632ae6f81e07f6f6613a4e70d633ae37e801d06114b590cfdcbdae5ee070",
+      "tag": "🇩🇪 Germany · 2N9F",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 297,
+      "error": null
+    },
+    {
+      "id": "846f5d44f5120c55873d4563f26809c9c30947259dc8a7c02784ad5ca9c1e804",
+      "tag": "🇩🇪 Germany · JD8P",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 423,
+      "error": null
+    },
+    {
+      "id": "53aec6565809c16767f84c3a03401a1149b908504f5854c95a49379ef94190e7",
+      "tag": "🇺🇸 United States · 1F8C",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 113,
+      "error": null
+    },
+    {
+      "id": "62013ece19c9bfce63a241018f80976101849098d9e84cd4b71321aaa24b6258",
+      "tag": "🇺🇸 United States · 1T9A",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 163,
+      "error": null
+    },
+    {
+      "id": "a709363781d1be965781bd86b51d816824a10ffa057e592e6479181c99f1dd4f",
+      "tag": "🇨🇭 Switzerland · 5RDE",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 436,
+      "error": null
+    },
+    {
+      "id": "74f8d51dbaf3187f12d005419f96271493dedeba7d704479ed4b4d2b8758e527",
+      "tag": "🇺🇸 United States · XAZ6",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 121,
+      "error": null
+    },
+    {
+      "id": "d5f63b1064181fa7fd35251ff1bd6536ba2432839bcd4d987729508b4f62a3b6",
+      "tag": "🇳🇱 Netherlands · W442",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 5378,
+      "error": null
+    },
+    {
+      "id": "5e4fb52062165b2f35330b105c377bc5b096cb65a07fe60bf1cd374eaf6129d9",
+      "tag": "🇺🇸 United States · 2PYV",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 113,
+      "error": null
+    },
+    {
+      "id": "b7dc5ecc30cf05f0b05b240796f1df94508cdbec374e2df50fc3db0488bff074",
+      "tag": "🇺🇸 United States · HWGQ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "057b6f5832f7090e36d3a601bcaf1dbd6bb310123993a140702ca699bb5f169f",
+      "tag": "🇩🇪 Germany · ACZ9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 394,
+      "error": null
+    },
+    {
+      "id": "81e6996b8611e61cad1057fffeea3a16e4d5c90bbf6a66e2ee82cf7c178016f7",
+      "tag": "🇮🇹 Italy · DE8B",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 325,
+      "error": null
+    },
+    {
+      "id": "9a285326236bc5bdeba4e94be592eaa9e345f8bfbc083b2ac69568f4a7f2937a",
+      "tag": "🇺🇸 United States · NRRA",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 147,
+      "error": null
+    },
+    {
+      "id": "8f557587f2c42bef8470e6b541d27020dedc1304ada125516912cbbfa1519464",
+      "tag": "🇺🇸 United States · 7AN3",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 204,
+      "error": null
+    },
+    {
+      "id": "39792db4ecffcb34be3c6e0dfb248e30a8f97bd1b663a8c742bc458791d7d502",
+      "tag": "🇨🇦 Canada · 9V1Y",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 64,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "5cb08b36a13be0dfa6326edd70e046d0a8be1becb8b60db150efb1e4edf0f0b1",
+      "tag": "🇨🇦 Canada · 9PRR",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "0a1596bcdc513acf2d6be7e84cfa1fe2d908b3489c968d8785e0709fdc3780ea",
+      "tag": "🇫🇷 France · 1MEZ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 395,
+      "error": null
+    },
+    {
+      "id": "f14b535aa16c6736d957cac9563ac2e444ee20b5528c58f744985de28a4c09bc",
+      "tag": "🇳🇱 Netherlands · H4KR",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 275,
+      "error": null
+    },
+    {
+      "id": "264c8387b46d217c4314b03ddd8d9aaabf8704843f1116071c9c97f9cdb3ea73",
+      "tag": "🇳🇱 Netherlands · G1F7",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 326,
+      "error": null
+    },
+    {
+      "id": "e143ac63c3ca76c806a70851be8a5f68b51a90e4beb14c251d94ff1390e3aa9b",
+      "tag": "🇺🇸 United States · 74F5",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 190,
+      "error": null
+    },
+    {
+      "id": "dab39d6ecdd76ea915a39ce8778cb5fcdb8aaf25cab1915f04a80f74c2523703",
+      "tag": "🇺🇸 United States · ZSA4",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 101,
+      "error": null
+    },
+    {
+      "id": "77e0fa18438bb32c056bf8e21a2b6cd6291e9c35c4ff45e3e19b902063b4cd4b",
+      "tag": "🇫🇷 France · 4MPQ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 391,
+      "error": null
+    },
+    {
+      "id": "9cbc2ca676a77890637d727bea86a0894519bd1347ff8612cb1437552f156921",
+      "tag": "🇺🇸 United States · H6EE",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 195,
+      "error": null
+    },
+    {
+      "id": "4df45de9b53beb072611ff573fee9cc84b9e4f1f539afbce8730d9b889b16b85",
+      "tag": "🇬🇧 United Kingdom · C7H4",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 361,
+      "error": null
+    },
+    {
+      "id": "a239c35390dde4ccf68c361c6ae4c37bc1cec58cf31a8ece4195cab92a2b3f8a",
+      "tag": "🇺🇸 United States · K8HN",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 194,
+      "error": null
+    },
+    {
+      "id": "42601fcb54159b15bfd7f326990febd7a685427f08c8ce95532ee2b852394e06",
+      "tag": "🇨🇦 Canada · YVE1",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 106,
+      "error": null
+    },
+    {
+      "id": "92ca5211a8b09947cd23353546b148e122c2ab26427f49eb8e781e14dc1aca33",
+      "tag": "🇳🇱 Netherlands · H17T",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 283,
+      "error": null
+    },
+    {
+      "id": "63e3f89c4812c7d3c3a0b37d9f2dfdecd922f293bbf87fb585cb02fa81b008a8",
+      "tag": "🇺🇸 United States · M59D",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 155,
+      "error": null
+    },
+    {
+      "id": "731a17529bc366aea6aa1158958585beb93ff49f8dcd8fcaec56bcd9696f2dc0",
+      "tag": "🇫🇷 France · RJEG",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 385,
+      "error": null
+    },
+    {
+      "id": "c6bf9a001f85841748b9a4fc1b78bf32abe3a9837879b3cf885224b648a1f757",
+      "tag": "🇺🇸 United States · 8NP3",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 49,
+      "error": null
+    },
+    {
+      "id": "10296b522c6bb7d1e9ec7d128bb086cae050d18228a87c28260fa06c0f927e74",
+      "tag": "🇬🇧 United Kingdom · DS21",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 256,
+      "error": null
+    },
+    {
+      "id": "753db41c54b26ab3042a14e22dd52d3209ae9fce4f567973b8658f83cf8a907c",
+      "tag": "🇺🇸 United States · 7BTP",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 159,
+      "error": null
+    },
+    {
+      "id": "4b6456816858daecd1a4a58f093ae81d9bc1d556956678e0752bd44d60f6e5c1",
+      "tag": "🇺🇸 United States · 5YYK",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 193,
+      "error": null
+    },
+    {
+      "id": "08b7fedbb5c23e4fbd19219bf98cb49c1b4ece0de53f52dfcb2d5f8a4f8b049f",
+      "tag": "🇨🇦 Canada · 2V3F",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 100,
+      "error": null
+    },
+    {
+      "id": "32929f156d6510ad48ae351b08417c866d970d35845402b573bf5a42ca7f8949",
+      "tag": "🇺🇸 United States · PEVE",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 132,
+      "error": null
+    },
+    {
+      "id": "f8cc86dc595b8622de9cf23036462b0b0f54b8ab650c639d149083f43cdbfe9f",
+      "tag": "🇺🇸 United States · 0W5Z",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 30,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "38f59f00737db1cd3885f1b98c43be5800f5bc7075c80393c4b1b8995437e456",
+      "tag": "🇺🇸 United States · 0N7T",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 116,
+      "error": null
+    },
+    {
+      "id": "01bc41f914b692400d13ca2969d819f182ed272de05b7b0a3198ce64ca3ed795",
+      "tag": "🇺🇸 United States · K3BR",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 144,
+      "error": null
+    },
+    {
+      "id": "6994848404b0c56ce6ffb5eb1184587aca8091ed78880dd44d3d2106adabfda4",
+      "tag": "🇬🇧 United Kingdom · 4V4Q",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 277,
+      "error": null
+    },
+    {
+      "id": "e2ce25aa01f04d3d44a256e120268bdff0148505d9d90ef6aa3bc36cbe1e5377",
+      "tag": "🇺🇸 United States · 7FAZ",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 142,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "09d989c035a58af3d9a9b39f60525768524d1ef2fdd14f309dd4f7c8291326b7",
+      "tag": "🇫🇷 France · 9HJD",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 392,
+      "error": null
+    },
+    {
+      "id": "7f5ee1b44aed246228104d5521a14eda32ff0a8c8a624880d5cdab79bf4406b3",
+      "tag": "🇳🇱 Netherlands · QWQR",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 316,
+      "error": null
+    },
+    {
+      "id": "a15207141ac6b042d3353cdade89c70fa382351fb7cc27f9a5e4c596bed265cb",
+      "tag": "🇫🇷 France · 8CAE",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 294,
+      "error": null
+    },
+    {
+      "id": "fd1850fecb0ae9a23d796c5e735d9bf262c7029f703368c93b12b5afddba8988",
+      "tag": "🇺🇸 United States · RFYG",
+      "type": "shadowsocks",
+      "success": false,
+      "latency_ms": 8010,
+      "error": "curl: (28) Connection timed out after 8002 milliseconds\n"
+    },
+    {
+      "id": "84cd61f9d065ef0fc2faad3592f2d7e62efb79ed0452ae96de7df2c18cdc45be",
+      "tag": "🇺🇸 United States · SXF9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 111,
+      "error": null
+    },
+    {
+      "id": "575b09d622b9785cc056dc3c5f487f6dd2ceb0acec04b88743ed593ff5ef97f7",
+      "tag": "🇺🇸 United States · HRNM",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 579,
+      "error": null
+    },
+    {
+      "id": "7d38737d86210545c43cfd6cb1e4aaf929e19d4e7cab10fc0148fed57aa31ffe",
+      "tag": "🇨🇦 Canada · CET5",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 57,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "e2e7371f63be04e356508fc708989d7c35ac25869d0132a09f94f91daa2f80f8",
+      "tag": "🇺🇸 United States · R4EWC",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 128,
+      "error": null
+    },
+    {
+      "id": "32211ead9e70c3d94d56e33892c4bdce04cc4b5637c4952ec75316775baa604f",
+      "tag": "🇺🇸 United States · M7ZS",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 40,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "ba7a32a19b31a243b4d7bab4b4514b4362bb17d6062d4f16a5ab44e03be6feae",
+      "tag": "🇺🇸 United States · PFFG",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 154,
+      "error": null
+    },
+    {
+      "id": "76f371ec1afc6404215dc7f65c8c27d756c672e441f63186d84abe992f86210d",
+      "tag": "🇫🇷 France · 712P",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 392,
+      "error": null
+    },
+    {
+      "id": "f6cebca72098e0a65b436c00e3c7d0cd5a95aca6360d9f3c31dff7fd8eb1bde6",
+      "tag": "🇺🇸 United States · A38E",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 88,
+      "error": null
+    },
+    {
+      "id": "292af6ca5cf8a3ba7506723113d71f88395ac1edd447c87e31ad5a752aa07ee3",
+      "tag": "🇮🇹 Italy · QTMV",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 332,
+      "error": null
+    },
+    {
+      "id": "c9695459d8ad904de79e8cda24548d9f227fe55097b82c992495c526223961d5",
+      "tag": "🇺🇸 United States · GWHX",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 124,
+      "error": null
+    },
+    {
+      "id": "bb10c2175716f00d9310ba68754a99c771434e9f693237127b9032c0bec9b5e3",
+      "tag": "🇺🇸 United States · GAD7",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 222,
+      "error": null
+    },
+    {
+      "id": "0569d04633b1d2b13af7eb999844dcc61a50b85d5a2d207f63a3bac048125e3e",
+      "tag": "🇨🇦 Canada · NVCW",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 109,
+      "error": null
+    },
+    {
+      "id": "06587254ea0847e21053c3720f5b3fd56ab9ca92c234d04ed4432bcc32bdd281",
+      "tag": "🇺🇸 United States · FFMV",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 97,
+      "error": null
+    },
+    {
+      "id": "483391828b8e4f48a2d59631fa8fe20644472ee3002fa3cc0d72bf962683670d",
+      "tag": "🇫🇷 France · 6EA3",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 283,
+      "error": null
+    },
+    {
+      "id": "0051c10226f17fb8a9c22697fe1a33da0c9a3a6e1ba5bd4569fe558094b5b3dc",
+      "tag": "🇺🇸 United States · BC2S",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 75,
+      "error": null
+    },
+    {
+      "id": "031965e9e7368fbdfb409dd293461eff5717728f1068c0a57a8bf9df09365c2e",
+      "tag": "🇨🇦 Canada · ZC6Y",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 101,
+      "error": null
+    },
+    {
+      "id": "03ed0077a939d2005b78a97829d14998d0e250c1a8685fec949a151e6b69b801",
+      "tag": "🇬🇧 United Kingdom · Y1CE",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 263,
+      "error": null
+    },
+    {
+      "id": "26955bd10efad163fd98e01bf2f30009997c817a6073a3260d23387ac7c53029",
+      "tag": "🇨🇦 Canada · YM9N",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 99,
+      "error": null
+    },
+    {
+      "id": "e0c27e2dd40eace745dd1ff151a7cb0fafe2f1f2b071cc40c173b38b34b14c56",
+      "tag": "🇿🇦 South Africa · 9D37",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 660,
+      "error": null
+    },
+    {
+      "id": "04429110997ba89a8ff7be0cccafce4a06f0506ef7c52be9d4745f7694525506",
+      "tag": "🇺🇸 United States · 9WCQ",
+      "type": "vmess",
+      "success": false,
+      "latency_ms": 30,
+      "error": "curl: (35) Recv failure: Connection reset by peer\n"
+    },
+    {
+      "id": "a5d2b74f6b595b7b8b907413f2369346ca6168de847fecc803d91fd60d49b8ad",
+      "tag": "🇫🇷 France · QZA1",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 390,
+      "error": null
+    },
+    {
+      "id": "e83201f976cc84d2ef1f9a509a1790c20a1ae5f69c4071cb21847e45e5c712a4",
+      "tag": "🇺🇸 United States · M6BJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 145,
+      "error": null
+    },
+    {
+      "id": "17a42adb65eebbabced5c819253a33338f71f2697ad131c179f1896ba63f8125",
+      "tag": "🇳🇱 Netherlands · HRDB",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 368,
+      "error": null
+    },
+    {
+      "id": "94c7d7c4456575f8714ef8aa8a58e4af3cf989da2947da97ce90a52617800c60",
+      "tag": "🇫🇷 France · DP5M",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 292,
+      "error": null
+    },
+    {
+      "id": "999b98975e055e172f2d64ed6ae854a15a7301d725d7d20d06542d3d5ccb4d06",
+      "tag": "🇫🇷 France · JG1B",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 287,
+      "error": null
+    },
+    {
+      "id": "e00475bec7dad91dfd2a5062bcac50111eb933a0438d5559f816b4ac5f3a2371",
+      "tag": "🇮🇹 Italy · HX9K",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 330,
+      "error": null
+    },
+    {
+      "id": "bee82bc533a279656efd8ca130b482e37e49c5faf7b0b823ce7921d2ae0b4c44",
+      "tag": "🇬🇧 United Kingdom · VD9B",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 264,
+      "error": null
+    },
+    {
+      "id": "fe522b8bf1ffc8c5c97476f5ff6dfa790e3a9b9d90e34a5e35c99a9444e37713",
+      "tag": "🇺🇸 United States · 3P4Z",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 264,
+      "error": null
+    },
+    {
+      "id": "a3e7ccbdc723fedfb2b2961995f444be5ac8259f94fb6ae4c2c124fac75d0d4e",
+      "tag": "🇫🇷 France · NNFJ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 387,
+      "error": null
+    },
+    {
+      "id": "57c0ce550492cc100659fe8797572ddbf3b79f4b7547824c67ffe6cc5f449fd1",
+      "tag": "🇫🇷 France · 0A33",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 304,
+      "error": null
+    },
+    {
+      "id": "164f38e2dd5e9d5adc8128965a0fbe5c5e988a86e770f8141fff9a0fe3c73eb8",
+      "tag": "🇺🇸 United States · 191Q",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 192,
+      "error": null
+    },
+    {
+      "id": "f2bb338d34c3a926a256d471487a172f4176f4732df8b4a69d3dce391bcc2e85",
+      "tag": "🇺🇸 United States · VFP9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 86,
+      "error": null
+    },
+    {
+      "id": "324e8c7d7184b10bdf40f0594e07c76c3ee28a5c7d08fe4fb23cb4e7317bda9a",
+      "tag": "🇺🇸 United States · H9NQ",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 149,
+      "error": null
+    },
+    {
+      "id": "2977f6ce16287e25999ec30632259d07f7435b244529c5b042e1f758c80de170",
+      "tag": "🇺🇸 United States · W3P9",
+      "type": "vmess",
+      "success": true,
+      "latency_ms": 205,
+      "error": null
+    },
+    {
+      "id": "95054f34948782859b76333af9811d3f37ed3dd1b6b7781ac66ddfeb6a3e0711",
+      "tag": "🇳🇱 Netherlands · KYBJ",
+      "type": "shadowsocks",
+      "success": true,
+      "latency_ms": 326,
+      "error": null
+    },
+    {
+      "id": "56e33c9c3698dd2407084d5de7e174ecb8f4e2f4e3aee12904fc17b57323af0a",
+      "tag": "🇨🇭 Switzerland · T4M2",
+      "type": "vless",
+      "success": true,
+      "latency_ms": 442,
+      "error": null
+    }
+  ]
+}

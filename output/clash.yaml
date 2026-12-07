@@ -1,0 +1,7 @@
+proxies: []
+proxy-groups:
+- name: 自动选择
+  type: select
+  proxies: []
+rules:
+- MATCH,自动选择
