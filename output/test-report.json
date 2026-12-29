@@ -1,13 +1,13 @@
 {
   "source": "https://sub.foxdetector.com/en/top500/sing-box.json",
   "source_unique_nodes": 494,
-  "batch_size": 200,
-  "batch_tested": 200,
-  "batch_success": 124,
-  "batch_failed": 76,
-  "round_completed": false,
-  "round_progress": "400/496",
-  "successful_nodes_accumulated_this_round": 322,
-  "shadowrocket_subscription_nodes": 322,
-  "clash_subscription_nodes": 322
+  "batch_size": 96,
+  "batch_tested": 96,
+  "batch_success": 22,
+  "batch_failed": 74,
+  "round_completed": true,
+  "round_progress": "496/496",
+  "successful_nodes_accumulated_this_round": 344,
+  "shadowrocket_subscription_nodes": 344,
+  "clash_subscription_nodes": 344
 }
