@@ -1355,6 +1355,695 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: '123456'
+- name: 🇺🇸 United States · WBRS
+  server: 139.64.165.116
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · 0G26C
+  server: 139.64.165.125
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · FVT7
+  server: 45.86.49.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · H60K
+  server: 109.104.152.96
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 France · EX4H
+  server: 23.162.152.101
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇪 Ireland · 151B
+  server: 151.245.149.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 France · K5RY
+  server: 172.99.189.248
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 Poland · BD9K
+  server: 217.30.10.44
+  port: 9041
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇳🇱 Netherlands · T4A9
+  server: 82.38.31.183
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇸🇪 Sweden · 9ZX7
+  server: 151.247.88.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 Sweden · 5ZKM
+  server: 151.247.88.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 United Kingdom · GX3Y
+  server: 142.202.51.112
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇧🇷 Brazil · 154P
+  server: 151.244.213.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · 2FP0
+  server: 147.90.31.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇩🇪 Germany · 3TYS
+  server: 82.118.19.153
+  port: 443
+  type: vless
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+- name: 🇸🇬 Singapore · H9YP
+  server: 95.134.118.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 Italy · YNVM
+  server: 91.201.65.122
+  port: 9059
+  type: ss
+  cipher: aes-256-cfb
+  password: 9XwYyZsK8SNzQDtY
+- name: 🇯🇵 Japan · WHZX
+  server: 8.209.249.205
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇨🇦 Canada · FC1V
+  server: 178.93.212.117
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · 17QHA
+  server: 139.64.165.174
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 Ukraine · JZKK
+  server: 178.94.237.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · CV73
+  server: 178.83.185.156
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 Netherlands · G40G
+  server: 82.38.31.218
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧 United Kingdom · HB7Q
+  server: 149.7.16.66
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 Japan · TCX4
+  server: 8.216.17.189
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇸🇪 Sweden · JFQ1
+  server: 151.247.88.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · NJ90
+  server: 82.38.31.210
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇦 Ukraine · S194
+  server: 143.244.46.241
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · 38H5
+  server: 82.38.31.204
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 Netherlands · ZB2W
+  server: 82.38.31.205
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇭🇷 Croatia · MK9R
+  server: 79.127.144.65
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇩 Moldova · 2470
+  server: 158.173.196.71
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇮🇹 Italy · EG63
+  server: 91.201.65.122
+  port: 9065
+  type: ss
+  cipher: aes-256-cfb
+  password: PeHSHm5SqEjBuEXE
+- name: 🇨🇦 Canada · Z799
+  server: 134.195.198.163
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+- name: 🇺🇦 Ukraine · PJM1
+  server: 178.94.237.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 Singapore · N2JG
+  server: 68.183.235.240
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇳🇱 Netherlands · 9TJK
+  server: 82.38.31.157
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 Netherlands · G13V
+  server: 82.38.31.212
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸 United States · W60DK8
+  server: 142.214.215.218
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 United States · W8PM
+  server: 142.202.49.74
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · FA3W
+  server: 82.38.31.213
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 Netherlands · CR9V
+  server: 193.29.139.223
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 Netherlands · 3YZS
+  server: 82.38.31.214
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇧🇷 Brazil · 45AB
+  server: 103.14.27.239
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · MHXB
+  server: 82.38.31.186
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇮🇱 Israel · N6PQ
+  server: leviko-il7549.shopingggg.ir
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · EC2J
+  server: 172.111.38.130
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · KMB1
+  server: 151.242.31.153
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · DEG8
+  server: 193.29.139.235
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇿 New Zealand · 0ZF4
+  server: 151.241.36.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 Italy · M0AA
+  server: 91.201.65.122
+  port: 9070
+  type: ss
+  cipher: aes-256-cfb
+  password: bf7v334KKDV3YDhH
+- name: 🇯🇵 Japan · S052
+  server: 163.8.44.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · P48N
+  server: 45.86.49.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 Japan · WJVT
+  server: 8.216.9.154
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇰🇷 South Korea · FD41
+  server: 141.164.54.56
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: chacha20-poly1305
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 Austria · WJST
+  server: leviko-at8952.shopingggg.ir
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇺🇸 United States · 31PG
+  server: 173.232.201.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · VAA3
+  server: 139.64.164.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 Canada · 1HZK
+  server: 178.93.212.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · CZ6J
+  server: 173.249.164.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 United Kingdom · PXX9
+  server: 142.202.51.42
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: chacha20-poly1305
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇳🇱 Netherlands · AR16
+  server: 82.38.31.217
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇺🇸 United States · SETQ
+  server: 139.64.164.73
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · 3ED4G
+  server: 140.150.199.42
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇾 Malaysia · C9YF
+  server: 151.244.14.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇾 Malaysia · ZR17
+  server: 151.244.14.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 Singapore · 1HTQ
+  server: 45.135.228.80
+  port: 443
+  type: trojan
+  password: UX82473651
+  sni: faithful-lemming.otter826.click
+  tls: true
+- name: 🇸🇪 Sweden · 8SSG
+  server: 151.247.88.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 Germany · XAJZ
+  server: 136.176.66.193
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 20d0c39f4d08c6c36d7cfb6a5eb67b15
+- name: 🇳🇱 Netherlands · 0SA5
+  server: 82.38.31.201
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇦🇷 Argentina · FYAZ
+  server: 89.40.166.7
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇲🇽 Mexico · 91QY
+  server: 151.242.20.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 Spain · 2R85
+  server: 151.247.78.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · H6TW
+  server: 45.86.50.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇹 Austria · F9CV
+  server: 154.47.19.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 Canada · C9T8
+  server: 178.93.212.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · D9DB
+  server: 158.173.6.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · QRYW
+  server: 172.111.38.161
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇱🇹 Lithuania · 79FQ
+  server: 195.238.126.20
+  port: 9001
+  type: ss
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
+- name: 🇫🇷 France · RCSZ
+  server: 38.109.228.210
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 Germany · 14M5
+  server: 161.97.160.224
+  port: 443
+  type: vless
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: passport.yandex.ru
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+- name: 🇸🇬 Singapore · A8BS
+  server: 164.37.216.15
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: chacha20-poly1305
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 United States · TE81
+  server: 216.106.176.197
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇲🇽 Mexico · 13CT
+  server: 151.242.20.9
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱 Netherlands · W8D6
+  server: 193.29.139.147
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇬🇧 United Kingdom · WSK6
+  server: 172.99.190.64
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 Germany · BCNQ
+  server: jdvymxi.cvewfjg.shop
+  port: 443
+  type: vless
+  uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs
+    short-id: 7a76f3c4b9dd
+- name: 🇺🇸 United States · 98MC
+  server: 169.197.141.130
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · T76T
+  server: 172.111.38.129
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · 55T3
+  server: 66.163.125.120
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · A4JB
+  server: 169.197.140.234
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 Japan · DY8N
+  server: 8.216.15.30
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 Japan · 9KDC
+  server: 8.216.8.0
+  port: 5555
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇺🇸 United States · YZ5G
+  server: 142.202.48.77
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇬 Bulgaria · E8QK
+  server: 195.123.226.21
+  port: 443
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: gateway.icloud.com
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+- name: 🇺🇸 United States · BAYR
+  server: 142.202.48.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 Brazil · NVBV
+  server: 103.88.232.55
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: chacha20-poly1305
+  network: tcp
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇬🇧 United Kingdom · PH12
+  server: 172.99.190.111
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇺🇸 United States · R01KE
+  server: 5.34.178.120
+  port: 443
+  type: vless
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+- name: 🇦🇹 Austria · FAYT
+  server: 154.47.19.43
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸 United States · SWZS
+  server: 151.242.31.144
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 自动选择
   type: select
@@ -1557,6 +2246,107 @@ proxy-groups:
   - 🇫🇷 France · JT98
   - 🇰🇿 Kazakhstan · F4YN
   - 🇯🇵 Japan · 7PAF
+  - 🇺🇸 United States · WBRS
+  - 🇺🇸 United States · 0G26C
+  - 🇺🇸 United States · FVT7
+  - 🇺🇸 United States · H60K
+  - 🇫🇷 France · EX4H
+  - 🇮🇪 Ireland · 151B
+  - 🇫🇷 France · K5RY
+  - 🇵🇱 Poland · BD9K
+  - 🇳🇱 Netherlands · T4A9
+  - 🇸🇪 Sweden · 9ZX7
+  - 🇸🇪 Sweden · 5ZKM
+  - 🇬🇧 United Kingdom · GX3Y
+  - 🇧🇷 Brazil · 154P
+  - 🇳🇱 Netherlands · 2FP0
+  - 🇩🇪 Germany · 3TYS
+  - 🇸🇬 Singapore · H9YP
+  - 🇮🇹 Italy · YNVM
+  - 🇯🇵 Japan · WHZX
+  - 🇨🇦 Canada · FC1V
+  - 🇺🇸 United States · 17QHA
+  - 🇺🇦 Ukraine · JZKK
+  - 🇳🇱 Netherlands · CV73
+  - 🇳🇱 Netherlands · G40G
+  - 🇬🇧 United Kingdom · HB7Q
+  - 🇯🇵 Japan · TCX4
+  - 🇸🇪 Sweden · JFQ1
+  - 🇳🇱 Netherlands · NJ90
+  - 🇺🇦 Ukraine · S194
+  - 🇳🇱 Netherlands · 38H5
+  - 🇳🇱 Netherlands · ZB2W
+  - 🇭🇷 Croatia · MK9R
+  - 🇲🇩 Moldova · 2470
+  - 🇮🇹 Italy · EG63
+  - 🇨🇦 Canada · Z799
+  - 🇺🇦 Ukraine · PJM1
+  - 🇸🇬 Singapore · N2JG
+  - 🇳🇱 Netherlands · 9TJK
+  - 🇳🇱 Netherlands · G13V
+  - 🇺🇸 United States · W60DK8
+  - 🇺🇸 United States · W8PM
+  - 🇳🇱 Netherlands · FA3W
+  - 🇳🇱 Netherlands · CR9V
+  - 🇳🇱 Netherlands · 3YZS
+  - 🇧🇷 Brazil · 45AB
+  - 🇳🇱 Netherlands · MHXB
+  - 🇮🇱 Israel · N6PQ
+  - 🇺🇸 United States · EC2J
+  - 🇺🇸 United States · KMB1
+  - 🇳🇱 Netherlands · DEG8
+  - 🇳🇿 New Zealand · 0ZF4
+  - 🇮🇹 Italy · M0AA
+  - 🇯🇵 Japan · S052
+  - 🇺🇸 United States · P48N
+  - 🇯🇵 Japan · WJVT
+  - 🇰🇷 South Korea · FD41
+  - 🇦🇹 Austria · WJST
+  - 🇺🇸 United States · 31PG
+  - 🇺🇸 United States · VAA3
+  - 🇨🇦 Canada · 1HZK
+  - 🇺🇸 United States · CZ6J
+  - 🇬🇧 United Kingdom · PXX9
+  - 🇳🇱 Netherlands · AR16
+  - 🇺🇸 United States · SETQ
+  - 🇺🇸 United States · 3ED4G
+  - 🇲🇾 Malaysia · C9YF
+  - 🇲🇾 Malaysia · ZR17
+  - 🇸🇬 Singapore · 1HTQ
+  - 🇸🇪 Sweden · 8SSG
+  - 🇩🇪 Germany · XAJZ
+  - 🇳🇱 Netherlands · 0SA5
+  - 🇦🇷 Argentina · FYAZ
+  - 🇲🇽 Mexico · 91QY
+  - 🇪🇸 Spain · 2R85
+  - 🇺🇸 United States · H6TW
+  - 🇦🇹 Austria · F9CV
+  - 🇨🇦 Canada · C9T8
+  - 🇺🇸 United States · D9DB
+  - 🇺🇸 United States · QRYW
+  - 🇱🇹 Lithuania · 79FQ
+  - 🇫🇷 France · RCSZ
+  - 🇩🇪 Germany · 14M5
+  - 🇸🇬 Singapore · A8BS
+  - 🇺🇸 United States · TE81
+  - 🇲🇽 Mexico · 13CT
+  - 🇳🇱 Netherlands · W8D6
+  - 🇬🇧 United Kingdom · WSK6
+  - 🇩🇪 Germany · BCNQ
+  - 🇺🇸 United States · 98MC
+  - 🇺🇸 United States · T76T
+  - 🇺🇸 United States · 55T3
+  - 🇺🇸 United States · A4JB
+  - 🇯🇵 Japan · DY8N
+  - 🇯🇵 Japan · 9KDC
+  - 🇺🇸 United States · YZ5G
+  - 🇧🇬 Bulgaria · E8QK
+  - 🇺🇸 United States · BAYR
+  - 🇧🇷 Brazil · NVBV
+  - 🇬🇧 United Kingdom · PH12
+  - 🇺🇸 United States · R01KE
+  - 🇦🇹 Austria · FAYT
+  - 🇺🇸 United States · SWZS
   - DIRECT
 rules:
 - MATCH,自动选择

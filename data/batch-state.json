@@ -500,7 +500,7 @@
     "30cc6360dee9394cdad41901f5db5ee8396629995e96a7c1e6e5ee10f957f1b9",
     "db3463b771e97aae85f968e6308fa45377f0eb3c5ddaecd8630dd77d8d203941"
   ],
-  "cursor": 200,
+  "cursor": 400,
   "successful": {
     "ef29ba1c77854de624fbca25c3dccd3c8b9a56eceaba9a1561e2d57a331d592a": {
       "flow": "xtls-rprx-vision",
@@ -2611,6 +2611,1012 @@
       "server": "47.74.27.11",
       "server_port": 5555,
       "tag": "🇯🇵 Japan · 7PAF",
+      "type": "shadowsocks"
+    },
+    "e55e3003bfb3a78597c7ed9b329b3113fecf275f138cfdbdfb7ba165301d8b39": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "139.64.165.116",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · WBRS",
+      "type": "shadowsocks"
+    },
+    "060bee24484b9e014faefc4d21018ebb904a77b1e660175bf4b6d491985c467d": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "139.64.165.125",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · 0G26C",
+      "type": "shadowsocks"
+    },
+    "a05f3b7e60ec905b9bab96c4880ba2727ab12f0bf088f0aa0335be1fa455af7c": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "45.86.49.9",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · FVT7",
+      "type": "shadowsocks"
+    },
+    "cb5f5d71c2fc37dde21380222ab99787e665bef2fc58acb635cba0aa2ea6c622": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "109.104.152.96",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · H60K",
+      "type": "shadowsocks"
+    },
+    "b5ccc26b6722ee59188823e779a2d2cca9ce7b883a23b5c4b16375ea859c7ac7": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "23.162.152.101",
+      "server_port": 19999,
+      "tag": "🇫🇷 France · EX4H",
+      "type": "shadowsocks"
+    },
+    "0459c35a9cf33057e382e9b128a8f15d660b0a0e093916cf5e8cc98e32944721": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.245.149.9",
+      "server_port": 19999,
+      "tag": "🇮🇪 Ireland · 151B",
+      "type": "shadowsocks"
+    },
+    "d1e5b115f6a3abd84d3a58003d0b1cb175bdc13b4d439a94701a8686be7cfe85": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "172.99.189.248",
+      "server_port": 19999,
+      "tag": "🇫🇷 France · K5RY",
+      "type": "shadowsocks"
+    },
+    "b29aa6fe2ed962db0d2f0881863a07387870e594ae99ee312bcca55d1913da51": {
+      "method": "aes-256-cfb",
+      "password": "U6qnYRhfyDmn8sgn",
+      "server": "217.30.10.44",
+      "server_port": 9041,
+      "tag": "🇵🇱 Poland · BD9K",
+      "type": "shadowsocks"
+    },
+    "83d63ad85a6f317b0b98fc5842721818b0cc343b91ca7e57ee6c8fb6574c5c0a": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.183",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · T4A9",
+      "type": "shadowsocks"
+    },
+    "84c4aec7e7db22d2f45df0f92c68b7bd12196f45ec1ad3db2e5ebced2702d0b3": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.247.88.54",
+      "server_port": 19999,
+      "tag": "🇸🇪 Sweden · 9ZX7",
+      "type": "shadowsocks"
+    },
+    "f93d09aa51dd85e58ec89bd36539021a5ba77d00432f7b90a6ed8d7fb4c6a019": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.247.88.90",
+      "server_port": 19999,
+      "tag": "🇸🇪 Sweden · 5ZKM",
+      "type": "shadowsocks"
+    },
+    "62231d9667065e87b32d3d41d44e3e9c1c77acc69f5b2c185ce9182eb6a5cf4c": {
+      "flow": "xtls-rprx-vision",
+      "server": "142.202.51.112",
+      "server_port": 52014,
+      "tag": "🇬🇧 United Kingdom · GX3Y",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    "b5381aeb57008620a31cfb4f40282511a3b167cedc7b03b123195da733674ff0": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.244.213.45",
+      "server_port": 19999,
+      "tag": "🇧🇷 Brazil · 154P",
+      "type": "shadowsocks"
+    },
+    "ee47fd29d2c9690225ad50f635498e3bc8085cb71881b4ac35631a1075a23f78": {
+      "flow": "xtls-rprx-vision",
+      "server": "147.90.31.16",
+      "server_port": 52014,
+      "tag": "🇳🇱 Netherlands · 2FP0",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    "1b8002356613b19169666a28ba4b66df20d2dc386b9cffacf6198111af623ae4": {
+      "flow": "xtls-rprx-vision",
+      "server": "82.118.19.153",
+      "server_port": 443,
+      "tag": "🇩🇪 Germany · 3TYS",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE",
+          "short_id": "670ed9f350bd8ee0"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "adcaa148-7c66-4282-a81a-99ec8afa029d"
+    },
+    "d87d94ae22d1c3cfdc5ba1e0862421febd8a1ce21091b30bf534d9c425683601": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "95.134.118.18",
+      "server_port": 19999,
+      "tag": "🇸🇬 Singapore · H9YP",
+      "type": "shadowsocks"
+    },
+    "6a91dc1df55536d9dde823a191772b4358e39fcfd7d988cf89a0ce5d47cb5464": {
+      "method": "aes-256-cfb",
+      "password": "9XwYyZsK8SNzQDtY",
+      "server": "91.201.65.122",
+      "server_port": 9059,
+      "tag": "🇮🇹 Italy · YNVM",
+      "type": "shadowsocks"
+    },
+    "7090f202789ea2cf910b541e7cb2f9eb26afaf6f3d60bc6451a23b645c7a607f": {
+      "method": "aes-256-gcm",
+      "password": "123456",
+      "server": "8.209.249.205",
+      "server_port": 5555,
+      "tag": "🇯🇵 Japan · WHZX",
+      "type": "shadowsocks"
+    },
+    "700293ac90ef0b665b9e1f0bac5611a39ae6493b7c3593aac23940696702192f": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.93.212.117",
+      "server_port": 19999,
+      "tag": "🇨🇦 Canada · FC1V",
+      "type": "shadowsocks"
+    },
+    "f487b4ccbbfd00e1f84bcc25ca0a08b48c127d1c41661b17906c80b1db9dc601": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "139.64.165.174",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · 17QHA",
+      "type": "shadowsocks"
+    },
+    "45b46bbfe0c08048c33f2d7f86a796ff7907abf6659c2c07b16ae925ff47da91": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.94.237.18",
+      "server_port": 19999,
+      "tag": "🇺🇦 Ukraine · JZKK",
+      "type": "shadowsocks"
+    },
+    "145cfba3c43c6d217d3a85fe8c7bf8942659700362f24792340f40b8de0bd271": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+      "server": "178.83.185.156",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · CV73",
+      "type": "shadowsocks"
+    },
+    "a2c850cfb2b3b873d0a5bb8c0c3aaa1cbedcb2b67aef0115fb730d8ecf56942d": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.218",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · G40G",
+      "type": "shadowsocks"
+    },
+    "47411e7778ba6f51ce18232277a866cdf900e6744d84a3973cf2696feb9cdb63": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "149.7.16.66",
+      "server_port": 19999,
+      "tag": "🇬🇧 United Kingdom · HB7Q",
+      "type": "shadowsocks"
+    },
+    "1c11022028cff91c1a32f4f149d37346ef31d38e738e4ea4d7ac3d0e31f69773": {
+      "method": "aes-256-gcm",
+      "password": "123456",
+      "server": "8.216.17.189",
+      "server_port": 5555,
+      "tag": "🇯🇵 Japan · TCX4",
+      "type": "shadowsocks"
+    },
+    "ffd11481ca575ca0831fb864b15855a4ae940b5e1adf3d8edf1fe759497bb867": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.247.88.9",
+      "server_port": 19999,
+      "tag": "🇸🇪 Sweden · JFQ1",
+      "type": "shadowsocks"
+    },
+    "49fe5d337df8d5cf10226382539c425c937567faf61e1ced9e265312b5731da9": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.210",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · NJ90",
+      "type": "shadowsocks"
+    },
+    "ac6033e982cd210b4c4d9259ce187519b05ae8ba773ef40c4ed6c8f3df936815": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "143.244.46.241",
+      "server_port": 19999,
+      "tag": "🇺🇦 Ukraine · S194",
+      "type": "shadowsocks"
+    },
+    "dab8ab1a806ff0e95f0b5f4194cea5003d09a58ea6d4ce25708cf5482c6124bf": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.204",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · 38H5",
+      "type": "shadowsocks"
+    },
+    "d982a012fafc580c80ef36e7065265c19f4a93c2ee360584d215f95eab1bfefe": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.205",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · ZB2W",
+      "type": "shadowsocks"
+    },
+    "9ad505daacca18c1e9ba7b9ea449d744cae4abaaf54fe4aa514a0397ca27b963": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "79.127.144.65",
+      "server_port": 19999,
+      "tag": "🇭🇷 Croatia · MK9R",
+      "type": "shadowsocks"
+    },
+    "f365e5ee8fed4a0e6015c5e4a424f6ce15311edacc3bb6c121ace62ab33878cd": {
+      "flow": "xtls-rprx-vision",
+      "server": "158.173.196.71",
+      "server_port": 52014,
+      "tag": "🇲🇩 Moldova · 2470",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    "f95b2e80acd27af4f4d2211f76bea53d1f8600a84e09375810b46674adf9f9b0": {
+      "method": "aes-256-cfb",
+      "password": "PeHSHm5SqEjBuEXE",
+      "server": "91.201.65.122",
+      "server_port": 9065,
+      "tag": "🇮🇹 Italy · EG63",
+      "type": "shadowsocks"
+    },
+    "d32bd40a2182ae82320f94c287e3d28f77dd853499bbad61383067b4e323904c": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "PmCqK98WqhSC",
+      "server": "134.195.198.163",
+      "server_port": 443,
+      "tag": "🇨🇦 Canada · Z799",
+      "type": "shadowsocks"
+    },
+    "aa560c686ffd555ca50db907cba2d51d99e492d8e08753b12beeedf6d0b24b82": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.94.237.9",
+      "server_port": 19999,
+      "tag": "🇺🇦 Ukraine · PJM1",
+      "type": "shadowsocks"
+    },
+    "5f0c616b9c77941d9dd5dd0fd11d904b4285193494697513c8c0546c8f5d2a1a": {
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6",
+      "server": "68.183.235.240",
+      "server_port": 8080,
+      "tag": "🇸🇬 Singapore · N2JG",
+      "type": "shadowsocks"
+    },
+    "b86816f8ccb639e22e1271e39aaee1c821b0521db8ddbbdabb3ddd1a29076a16": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+      "server": "82.38.31.157",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · 9TJK",
+      "type": "shadowsocks"
+    },
+    "57a1fa1c10fb82489ee5bad4577e00b599911f9ab872b5360449150553ba417a": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.212",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · G13V",
+      "type": "shadowsocks"
+    },
+    "dc3d3faa4e37ccc1b60a630180bca4e990acaa5ba659519b8b801c9ea1089471": {
+      "flow": "xtls-rprx-vision",
+      "server": "142.214.215.218",
+      "server_port": 52014,
+      "tag": "🇺🇸 United States · W60DK8",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    "594b0c349e91cc02fadcf239bb94b827309a7d7e0ed9683040e17e124d7aa8c7": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "142.202.49.74",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · W8PM",
+      "type": "shadowsocks"
+    },
+    "caf1e309a281d64405a3569bb3f7bbb6f3cd66b774c4ed16a2b0d2891457a692": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.213",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · FA3W",
+      "type": "shadowsocks"
+    },
+    "198b1d6a042279ba8c4b63e4647834d9796346646bede2747091f61276b63334": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "193.29.139.223",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · CR9V",
+      "type": "shadowsocks"
+    },
+    "23bcc95ff2682b098ac1966f7f08d7eae49b4fccca765006e921dca044406f5a": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.214",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · 3YZS",
+      "type": "shadowsocks"
+    },
+    "36cf2ae9de1b534d6a8268f6d74be7ef73ebb7e0e576623861f54154af4fffd2": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "103.14.27.239",
+      "server_port": 19999,
+      "tag": "🇧🇷 Brazil · 45AB",
+      "type": "shadowsocks"
+    },
+    "417f3ec47571d684d3b3e028d3cd135a8fdf7a984b432329de25cfbf1abc5112": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.186",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · MHXB",
+      "type": "shadowsocks"
+    },
+    "0bf8e115915c6bc18a360fe4f5bd87341ca390ced37d17e4872d9702572e652b": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "leviko-il7549.shopingggg.ir",
+      "server_port": 19999,
+      "tag": "🇮🇱 Israel · N6PQ",
+      "type": "shadowsocks"
+    },
+    "c005193c6348ac6cd91aa5fdf8a69795b51ec7b01c5cb21f380c8f73a7205bb7": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "172.111.38.130",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · EC2J",
+      "type": "shadowsocks"
+    },
+    "a98181479e98b7e06cbdfac14979a3a0537fee59ccf417299f2d4ec585f91002": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.242.31.153",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · KMB1",
+      "type": "shadowsocks"
+    },
+    "970d7ba421e183aae00508c583b61474e824c0099856b083d2af428fe1bac4e9": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+      "server": "193.29.139.235",
+      "server_port": 443,
+      "tag": "🇳🇱 Netherlands · DEG8",
+      "type": "shadowsocks"
+    },
+    "a5cca09c27e2dc91c69de0662843487665e9a593654f905fc0a70dc0cb16c3bf": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.241.36.18",
+      "server_port": 19999,
+      "tag": "🇳🇿 New Zealand · 0ZF4",
+      "type": "shadowsocks"
+    },
+    "3c1abfa917c625c21e3d9f9305a6c12eb723e8fe151b7d1dc1a484d232dcb4a0": {
+      "method": "aes-256-cfb",
+      "password": "bf7v334KKDV3YDhH",
+      "server": "91.201.65.122",
+      "server_port": 9070,
+      "tag": "🇮🇹 Italy · M0AA",
+      "type": "shadowsocks"
+    },
+    "ba9b426a7defad09fa883fa86bc95130149f7f9d087ab137fbb57b66de920e13": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "163.8.44.9",
+      "server_port": 19999,
+      "tag": "🇯🇵 Japan · S052",
+      "type": "shadowsocks"
+    },
+    "b29d0dff4e8b5c845ee871e182c81a27c97e4e1a1f73ef6a8c4b2094628ed706": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "45.86.49.18",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · P48N",
+      "type": "shadowsocks"
+    },
+    "815b19fb261ed17262617e782b2be85e03f4161616ee78b295a261ade81fa7e4": {
+      "method": "aes-256-gcm",
+      "password": "123456",
+      "server": "8.216.9.154",
+      "server_port": 5555,
+      "tag": "🇯🇵 Japan · WJVT",
+      "type": "shadowsocks"
+    },
+    "83b1913889d8c30534bb540af63ebdf96fe235c65a48ff528763644d64499fa8": {
+      "alter_id": 0,
+      "security": "chacha20-poly1305",
+      "server": "141.164.54.56",
+      "server_port": 11371,
+      "tag": "🇰🇷 South Korea · FD41",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    "6f8b884bcb201b645a3f3f91b998f1b8b46c6d52e3525783d39bc97f412ffd05": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
+      "server": "leviko-at8952.shopingggg.ir",
+      "server_port": 8388,
+      "tag": "🇦🇹 Austria · WJST",
+      "type": "shadowsocks"
+    },
+    "022b7ad34804825c79cabd57d98285cd7eb2665f614689beb4c2da4db63d3440": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "173.232.201.27",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · 31PG",
+      "type": "shadowsocks"
+    },
+    "68b93c8196ccba0f08df8ccb4f96a01e2f342e1ec535d0b04a7ad0df9784b25f": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "139.64.164.90",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · VAA3",
+      "type": "shadowsocks"
+    },
+    "d6101356a4011ceacf7a1ae99549337924493c420f1c9324762d6d8b12e4ed7a": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.93.212.18",
+      "server_port": 19999,
+      "tag": "🇨🇦 Canada · 1HZK",
+      "type": "shadowsocks"
+    },
+    "93ce5a654de344fdd0978c8b2723d4ea7dd1fd7e245ff125c754044535e1fe56": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "173.249.164.36",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · CZ6J",
+      "type": "shadowsocks"
+    },
+    "6cce0cd287c5813a253401e048d20c9b1f4f6e48b1fc89ba8e1ed854ac10a52f": {
+      "alter_id": 0,
+      "security": "chacha20-poly1305",
+      "server": "142.202.51.42",
+      "server_port": 1270,
+      "tag": "🇬🇧 United Kingdom · PXX9",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    "845bc58c5f779459c6e955f9092d040358851ca695359d5bde7486c85d48b7db": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.217",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · AR16",
+      "type": "shadowsocks"
+    },
+    "b4037a9a6f565e1af984d78350b1e12f82663c38d89abdf94db54bc814bf5a7a": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "139.64.164.73",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · SETQ",
+      "type": "shadowsocks"
+    },
+    "7869bbb1b7a7f9779a58b54fdc23d18dcf0ff6283481a0136399f8c716aef650": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "140.150.199.42",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · 3ED4G",
+      "type": "shadowsocks"
+    },
+    "fed5ac7eaf6f6dfe270a9ce51f5eb987d9c6bf15d18e4082e6a1742c96503abc": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.244.14.9",
+      "server_port": 19999,
+      "tag": "🇲🇾 Malaysia · C9YF",
+      "type": "shadowsocks"
+    },
+    "c85e67ec4f0fdbf096ea2fd85ea6da08b0b56cc61e8671362c517c79011563da": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.244.14.18",
+      "server_port": 19999,
+      "tag": "🇲🇾 Malaysia · ZR17",
+      "type": "shadowsocks"
+    },
+    "4a976975e8ab4934410af6db1abae18540d16ea74b35d5d98b03bdf725b2cfb5": {
+      "password": "UX82473651",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "tag": "🇸🇬 Singapore · 1HTQ",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "server_name": "faithful-lemming.otter826.click"
+      },
+      "type": "trojan"
+    },
+    "e4ddc9f5ee19a1837531b0c7a0b6aab639e128c6ee56e9e8c93676137f4d190d": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.247.88.72",
+      "server_port": 19999,
+      "tag": "🇸🇪 Sweden · 8SSG",
+      "type": "shadowsocks"
+    },
+    "65a19fc7219af59122c144a8b2d7fa8e7587869777ba2b4c84570813c8cf68e4": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "20d0c39f4d08c6c36d7cfb6a5eb67b15",
+      "server": "136.176.66.193",
+      "server_port": 443,
+      "tag": "🇩🇪 Germany · XAJZ",
+      "type": "shadowsocks"
+    },
+    "700b2367a7dc2b6cef2c3a78b6f7d0d499cc26319d32ae650874043d5efd431a": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "82.38.31.201",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · 0SA5",
+      "type": "shadowsocks"
+    },
+    "fc8231686b1597db4080b58c0d13999612cf105947bd8c46b6d303a962689fc5": {
+      "flow": "xtls-rprx-vision",
+      "server": "89.40.166.7",
+      "server_port": 52014,
+      "tag": "🇦🇷 Argentina · FYAZ",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    "1d7d662fa758f0a7f63e81e28f886427201df84170982e66421559b1fbb91ac7": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.242.20.36",
+      "server_port": 19999,
+      "tag": "🇲🇽 Mexico · 91QY",
+      "type": "shadowsocks"
+    },
+    "8890ea7487a48fe9400ad8b4ffaf09be427d7803c763f7b3a358f77cf8a03391": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.247.78.81",
+      "server_port": 19999,
+      "tag": "🇪🇸 Spain · 2R85",
+      "type": "shadowsocks"
+    },
+    "9fb9aec6d4df5050cb427d24f70cebeff07c8c6144f1a6e8e779d90542abb140": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "45.86.50.18",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · H6TW",
+      "type": "shadowsocks"
+    },
+    "fcc2e1dfeeac4861997420637384a93e2c5801a482fb54db8332046dfa5808ce": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "154.47.19.45",
+      "server_port": 19999,
+      "tag": "🇦🇹 Austria · F9CV",
+      "type": "shadowsocks"
+    },
+    "6c02a7a32bb2854e7a3af13ac01d4979b731e15b092b45342af5922d6f3b4bad": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.93.212.27",
+      "server_port": 19999,
+      "tag": "🇨🇦 Canada · C9T8",
+      "type": "shadowsocks"
+    },
+    "3c5f3869b4e977ebc5ade92bb98e47132881aebc70a0a1d1fc741e24351567e1": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "158.173.6.9",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · D9DB",
+      "type": "shadowsocks"
+    },
+    "6bfb0215abd67bbb63be47129badb8aa23429c0e6b1d17ea06198c920c681678": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "172.111.38.161",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · QRYW",
+      "type": "shadowsocks"
+    },
+    "3534949279eee8cc5d29d0243d816c3fa6bd39d1ea205804eb38480f1e8953d0": {
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y",
+      "server": "195.238.126.20",
+      "server_port": 9001,
+      "tag": "🇱🇹 Lithuania · 79FQ",
+      "type": "shadowsocks"
+    },
+    "8a3e46f99218d19cf43e20057fa78ec14e9d16dff62d083befb9f997e39d287a": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "38.109.228.210",
+      "server_port": 19999,
+      "tag": "🇫🇷 France · RCSZ",
+      "type": "shadowsocks"
+    },
+    "e3f67b76d3debb21a11fa952116fe3d49bab22d6688ca76222b831a9d50cd969": {
+      "flow": "xtls-rprx-vision",
+      "server": "161.97.160.224",
+      "server_port": 443,
+      "tag": "🇩🇪 Germany · 14M5",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
+          "short_id": "e6"
+        },
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    },
+    "822cd56811a21671c6c584747b702897836c6b5a4d4b5e0daa530ecd17748677": {
+      "alter_id": 0,
+      "security": "chacha20-poly1305",
+      "server": "164.37.216.15",
+      "server_port": 11371,
+      "tag": "🇸🇬 Singapore · A8BS",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    "94299aff4b66f5a2296cc3c535fedaa64868da0aa69552652ad04e0ffaa80972": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "216.106.176.197",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · TE81",
+      "type": "shadowsocks"
+    },
+    "01fc110d9bd1fbd294e3b8af736590b945aa89416d534ae81fa2b381fcd4c0cf": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.242.20.9",
+      "server_port": 19999,
+      "tag": "🇲🇽 Mexico · 13CT",
+      "type": "shadowsocks"
+    },
+    "a875ead0bf228bafd71b3fef5a63b24cd0488d3aa8a725f47f0939abb46e88d9": {
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ",
+      "server": "193.29.139.147",
+      "server_port": 8080,
+      "tag": "🇳🇱 Netherlands · W8D6",
+      "type": "shadowsocks"
+    },
+    "c1939f175e5a9c2e85521582cb1976d7896d7be48d4305ff44dff7111a54f689": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "172.99.190.64",
+      "server_port": 19999,
+      "tag": "🇬🇧 United Kingdom · WSK6",
+      "type": "shadowsocks"
+    },
+    "1f82eb57d11a126ad06645ff3191d3a2544d598be21b659e815c6fdef57bc22a": {
+      "flow": "xtls-rprx-vision",
+      "server": "jdvymxi.cvewfjg.shop",
+      "server_port": 443,
+      "tag": "🇩🇪 Germany · BCNQ",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs",
+          "short_id": "7a76f3c4b9dd"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "711c018e-2692-4aa8-93f3-544d83fcd16c"
+    },
+    "e3c98dd41f2558f7ec6479f3613333644108143780cbe0f7002f3f88e85580fa": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "169.197.141.130",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · 98MC",
+      "type": "shadowsocks"
+    },
+    "4088bed437635bc0917c6d16abd04a3aeb29cbddb1b6d7869691d8576451e01f": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "172.111.38.129",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · T76T",
+      "type": "shadowsocks"
+    },
+    "2afc3a8ad670f1855a43d447b965fa84bac3da8a5b031ddf467f24b8dc6ab753": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "66.163.125.120",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · 55T3",
+      "type": "shadowsocks"
+    },
+    "180c4458d947c5f1a7d3c04be48adcaace7b79452fd1de2dda0c52a04295fc14": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "169.197.140.234",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · A4JB",
+      "type": "shadowsocks"
+    },
+    "d83863f9e22a614683dd6ac0a82818d00dd984a890b21549019a75b407928f59": {
+      "method": "aes-256-gcm",
+      "password": "123456",
+      "server": "8.216.15.30",
+      "server_port": 5555,
+      "tag": "🇯🇵 Japan · DY8N",
+      "type": "shadowsocks"
+    },
+    "0323c9c265ecee75809dd2f230b7e64137c035f38b9fadda8074f47374a63533": {
+      "method": "aes-256-gcm",
+      "password": "123456",
+      "server": "8.216.8.0",
+      "server_port": 5555,
+      "tag": "🇯🇵 Japan · 9KDC",
+      "type": "shadowsocks"
+    },
+    "832a193969ac79aaa9ec40e1afb01eae1c240f130d2c80c2bb214060598bd00d": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "142.202.48.77",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · YZ5G",
+      "type": "shadowsocks"
+    },
+    "de0cabe8c445355bf2005be9feff5843cd0da8496b404b4535c098eae326931f": {
+      "flow": "xtls-rprx-vision",
+      "server": "195.123.226.21",
+      "server_port": 443,
+      "tag": "🇧🇬 Bulgaria · E8QK",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+          "short_id": "77bb0d07bddbc832"
+        },
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355"
+    },
+    "25c96f991af983e710a301b7e48633f08d1da6920ba9e28d4312019caeba295b": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "142.202.48.81",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · BAYR",
+      "type": "shadowsocks"
+    },
+    "c69269ddd33d33158cf7fab8737331119c5e423a4ea0b52258c00aa75b731499": {
+      "alter_id": 0,
+      "security": "chacha20-poly1305",
+      "server": "103.88.232.55",
+      "server_port": 1270,
+      "tag": "🇧🇷 Brazil · NVBV",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    "4b98bc8fc6ac35002cf6457bace1f248c3a6a241151e557d79afab39b5acf331": {
+      "flow": "xtls-rprx-vision",
+      "server": "172.99.190.111",
+      "server_port": 52014,
+      "tag": "🇬🇧 United Kingdom · PH12",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    "3d96f59a946b8903494fa37430ab678757ff342f6d55b7e507a302bfa0a7a6a2": {
+      "flow": "xtls-rprx-vision",
+      "server": "5.34.178.120",
+      "server_port": 443,
+      "tag": "🇺🇸 United States · R01KE",
+      "tls": {
+        "alpn": null,
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw",
+          "short_id": "e16bbf1a5bee2321"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "23b848b7-93e5-4d96-b36d-ed704912e5b7"
+    },
+    "39cdb4e8fbf3135a5994bc0461886a2b0cb23447a75c8e2b389599ec116f6b9c": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "154.47.19.43",
+      "server_port": 19999,
+      "tag": "🇦🇹 Austria · FAYT",
+      "type": "shadowsocks"
+    },
+    "f75416c866d7aa1956cb9d69edd2d869f785709b7a2781e5005a5432d11342fe": {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.242.31.144",
+      "server_port": 19999,
+      "tag": "🇺🇸 United States · SWZS",
       "type": "shadowsocks"
     }
   }
